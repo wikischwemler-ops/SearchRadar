@@ -2,10 +2,10 @@
 
 # SearchRadar – results
 
-Updated: 2026-11-28T10:24:40+00:00 (UTC) · 72 active listings
+Updated: 2026-11-28T18:57:34+00:00 (UTC) · 69 active listings
 
 
-## 🚗 Cars (24)
+## 🚗 Cars (23)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -18,7 +18,6 @@ Updated: 2026-11-28T10:24:40+00:00 (UTC) · 72 active listings
 | 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 9.900 € | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.700 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 23:12 | [BMW 116i Sport Line/VOLLSHEFT/KLIMA/NAVI/PDC/RCAM/BT](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-sport-line-vollsheft-klima-navi-pdc-rcam-bt/3553772472-216-4764) | 9.950 € | 132.900 km · 2018 · 68526 Ladenburg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:07 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3577308635-216-9245) | 9.800 € | 116.270 km · 2016 · 74072 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 9.000 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 9.000 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [Bmw 118i, Klima, Navigation, Scheckheft](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-klima-navigation-scheckheft/3578603074-216-8800) | 8.500 € ▼ (was 8.900 €) | 158.000 km · 2017 · 75015 Bretten | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
@@ -40,17 +39,17 @@ Updated: 2026-11-28T10:24:40+00:00 (UTC) · 72 active listings
 |---|---|---:|---|---|---|
 | 2026-11-28 10:21 | [ZWIFT RIDE MIT KICKR CORE 2 (optl. Speditionsversand möglich)](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-kickr-core-2-optl-speditionsversand-moeglich-/3584419418-230-9042) | 930 € | 71336 Waiblingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 17:06 | [Zwift Ride + Wahoo KICKR CORE 2 - WIE NEU, <100 km](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-wie-neu-100-km/3572468464-230-8889) | 1.099 € | 100 km · 70736 Fellbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 640 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 | 2026-11-15 07:40 | [Zwift Ride inklusive Wahoo KICKR CORE 2](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-inklusive-wahoo-kickr-core-2/3540984818-217-8939) | 980 € ▼ (was 1.040 €) | 73329 Kuchen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-11-15 07:40 | [GARMIN Rally RS210 Wattmess-System beidseitige Messung Shimano](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-wattmess-system-beidseitige-messung-shimano/3571191285-217-4506) | 550 € ▼ (was 600 €) | 64521 Groß-Gerau | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
-## 👕 Clothing (42)
+## 👕 Clothing (40)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-11-26 23:49 | [adidas TERREX Xperior Light Pants - olive strata 46 S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-light-pants-olive-strata-46-s/3583230966-160-7257) | 50 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-23 21:18 | [Adidas Terrex Skihose Herren Gr. S,Primaloft](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-skihose-herren-gr-s-primaloft/3580776831-160-5670) | 55 € | 83536 Gars am Inn | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-23 21:18 | [Adidas Terrex Skihose Herren Gr. S,Primaloft](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-skihose-herren-gr-s-primaloft/3580776831-160-5670) | 45 € ▼ (was 55 €) | 83536 Gars am Inn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [Adidas Terrex Weste S Wandern Skifahren Skilanglauf](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-weste-s-wandern-skifahren-skilanglauf/3579691958-160-404) | 40 € | 66538 Neunkirchen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke blau](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-blau/3579726878-160-6798) | 100 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke gelb](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-gelb/3579729385-160-6798) | 100 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -77,8 +76,6 @@ Updated: 2026-11-28T10:24:40+00:00 (UTC) · 72 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas TERREX Primegreen Full-Zip Fleecejacke Gr. S Neongelb](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-primegreen-full-zip-fleecejacke-gr-s-neongelb/3564933168-160-6817) | 25 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Skyclimb Fleece Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-skyclimb-fleece-jacke/3564948226-160-6817) | 30 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Lauf und Sportjacke mit Kapuze dunkelgrau Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-lauf-und-sportjacke-mit-kapuze-dunkelgrau-gr-s/3564967687-160-6817) | 20 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Herren Adidas -Terrex - Jacke](https://www.kleinanzeigen.de/s-anzeige/herren-adidas-terrex-jacke/3565873031-160-6542) | 60 € | 84079 Bruckberg bei Landshut | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
