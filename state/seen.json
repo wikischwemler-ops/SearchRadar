@@ -220,6 +220,18 @@
    "t": "2026-11-28T18:54:35+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3585821830": {
+   "t": "2026-11-29T17:46:41+00:00",
+   "m": false
+  },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3585833605": {
+   "t": "2026-11-29T17:46:41+00:00",
+   "m": false
+  },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3585887787": {
+   "t": "2026-11-29T17:46:41+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -371,6 +383,10 @@
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3584613344": {
    "t": "2026-11-28T18:54:43+00:00",
    "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3585362739": {
+   "t": "2026-11-29T17:46:53+00:00",
+   "m": true
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:38b4a2e4-49da-49dc-ae3d-616570267883": {
    "t": "2026-11-21T21:06:26+00:00",
@@ -804,6 +820,10 @@
    "t": "2026-11-26T23:49:36+00:00",
    "m": true
   },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3585962567": {
+   "t": "2026-11-29T17:47:07+00:00",
+   "m": true
+  },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3518797838": {
    "t": "2026-11-29T08:43:36+00:00",
    "m": true
@@ -1051,6 +1071,10 @@
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3584123446": {
    "t": "2026-11-27T18:56:31+00:00",
    "m": false
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3585950518": {
+   "t": "2026-11-29T17:47:25+00:00",
+   "m": true
   }
  },
  "errors": {
