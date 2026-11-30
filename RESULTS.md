@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-11-29T17:49:26+00:00 (UTC) · 70 active listings
+Updated: 2026-11-30T00:10:35+00:00 (UTC) · 70 active listings
 
 
 ## 👕 Clothing (39)
@@ -64,8 +64,8 @@ Updated: 2026-11-29T17:49:26+00:00 (UTC) · 70 active listings
 | 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 9.900 € | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.600 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 23:12 | [BMW 116i Sport Line/VOLLSHEFT/KLIMA/NAVI/PDC/RCAM/BT](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-sport-line-vollsheft-klima-navi-pdc-rcam-bt/3553772472-216-4764) | 9.950 € | 132.900 km · 2018 · 68526 Ladenburg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 9.000 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 9.000 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [Bmw 118i, Klima, Navigation, Scheckheft](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-klima-navigation-scheckheft/3578603074-216-8800) | 8.500 € ▼ (was 8.900 €) | 158.000 km · 2017 · 75015 Bretten | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
