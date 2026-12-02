@@ -240,6 +240,14 @@
    "t": "2026-11-30T21:24:03+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3587568046": {
+   "t": "2026-12-02T08:58:03+00:00",
+   "m": false
+  },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3588081795": {
+   "t": "2026-12-02T08:58:03+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -407,6 +415,10 @@
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3587260306": {
    "t": "2026-12-01T10:51:37+00:00",
    "m": true
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3588183010": {
+   "t": "2026-12-02T08:58:12+00:00",
+   "m": false
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:38b4a2e4-49da-49dc-ae3d-616570267883": {
    "t": "2026-11-21T21:06:26+00:00",
@@ -656,6 +668,14 @@
    "t": "2026-11-30T21:24:38+00:00",
    "m": false
   },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3587543485": {
+   "t": "2026-12-02T08:58:44+00:00",
+   "m": true
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3588014271": {
+   "t": "2026-12-02T08:58:38+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
    "t": "2026-11-14T10:21:11+00:00",
    "m": false
@@ -760,6 +780,10 @@
    "t": "2026-11-27T08:23:53+00:00",
    "m": false
   },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:a5ddf345-8abe-4fc3-b7f1-91f17da4a487": {
+   "t": "2026-12-02T08:58:23+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:aca6938d-a083-48b3-9524-b277b58401c0": {
    "t": "2026-11-13T16:18:54+00:00",
    "m": true
@@ -782,6 +806,10 @@
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:cb5f9cd8-165a-4aa1-ac58-e5c08ea8a7b1": {
    "t": "2026-11-14T06:31:46+00:00",
+   "m": false
+  },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:d108877b-5287-4b3f-b665-4683889a6f9f": {
+   "t": "2026-12-02T08:58:25+00:00",
    "m": false
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:e282ed59-24b1-4577-94e5-5584086ef41c": {
@@ -1118,6 +1146,22 @@
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587352062": {
    "t": "2026-12-01T10:52:05+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587550857": {
+   "t": "2026-12-02T08:58:57+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587557536": {
+   "t": "2026-12-02T08:58:55+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587902629": {
+   "t": "2026-12-02T08:58:53+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587915817": {
+   "t": "2026-12-02T08:58:51+00:00",
    "m": true
   }
  },
