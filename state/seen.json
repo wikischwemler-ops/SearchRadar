@@ -420,6 +420,18 @@
    "t": "2026-12-02T08:58:12+00:00",
    "m": false
   },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3588382074": {
+   "t": "2026-12-03T11:30:52+00:00",
+   "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3588406640": {
+   "t": "2026-12-03T11:30:52+00:00",
+   "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3588805323": {
+   "t": "2026-12-03T11:30:52+00:00",
+   "m": false
+  },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:38b4a2e4-49da-49dc-ae3d-616570267883": {
    "t": "2026-11-21T21:06:26+00:00",
    "m": false
@@ -459,6 +471,14 @@
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:b2c35097-0702-43a8-b8c6-b9caf12f3790": {
    "t": "2026-11-21T21:06:36+00:00",
    "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:bf85295b-7809-4290-883d-2de77eebdbb0": {
+   "t": "2026-12-03T11:31:23+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:c510f449-346c-49f9-9ff0-ebb1f85afbb9": {
+   "t": "2026-12-03T11:31:19+00:00",
+   "m": true
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:c56a7ead-e329-4bbf-94b1-05a692e6a535": {
    "t": "2026-11-30T21:24:36+00:00",
@@ -888,6 +908,10 @@
    "t": "2026-11-29T17:47:07+00:00",
    "m": true
   },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3586767688": {
+   "t": "2026-12-03T11:31:10+00:00",
+   "m": true
+  },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3518797838": {
    "t": "2026-11-29T08:43:36+00:00",
    "m": true
@@ -1162,6 +1186,14 @@
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3587915817": {
    "t": "2026-12-02T08:58:51+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3588330383": {
+   "t": "2026-12-03T11:31:35+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3588664718": {
+   "t": "2026-12-03T11:31:33+00:00",
    "m": true
   }
  },
