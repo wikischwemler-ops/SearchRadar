@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-04T17:01:24+00:00 (UTC) · 83 active listings
+Updated: 2026-12-04T23:56:51+00:00 (UTC) · 82 active listings
 
 
 ## 👕 Clothing (48)
@@ -58,7 +58,7 @@ Updated: 2026-12-04T17:01:24+00:00 (UTC) · 83 active listings
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-## 🚗 Cars (29)
+## 🚗 Cars (28)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -71,7 +71,6 @@ Updated: 2026-12-04T17:01:24+00:00 (UTC) · 83 active listings
 | 2026-11-30 21:24 | [BMW 118 118 i Advantage*NAVI*SHZ*KLIMA*EURO 6*Tempomat](https://www.autoscout24.de/angebote/c56a7ead-e329-4bbf-94b1-05a692e6a535) | 9.450 € | 123.000 km · 2019 · 78050 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-29 17:47 | [Golf 1.0 TSI](https://www.kleinanzeigen.de/s-anzeige/golf-1-0-tsi/3585962567-216-7972) | 8.490 € | 85.000 km · 2017 · 68305 Mannheim | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-29 08:43 | [BMW 116 1 Limousine 5-trg. 116 i Advantage](https://www.autoscout24.de/angebote/47e6edee-0a41-4fa8-a11c-13f16ee030d6) | 8.999 € | 96.000 km · 2017 · 89564 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-28 10:22 | [BMW 116 1 Limousine 5-trg. 116 i Advantage](https://www.kleinanzeigen.de/s-anzeige/bmw-116-1-limousine-5-trg-116-i-advantage/3584333489-216-9054) | 8.999 € | 96.000 km · 2017 · 89564 Nattheim | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-28 01:57 | [Volkswagen Golf VII Lim. Allstar BMT 7 /SHZ/TEMP/PDC/TÜV/](https://www.autoscout24.de/angebote/e282ed59-24b1-4577-94e5-5584086ef41c) | 9.999 € | 89.000 km · 2016 · 76448 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-26 23:49 | [VW GOLF VII 1.2TSI 110PS ALLSTAR •2HAND•TÜV 08/28•TEMP•MFA•](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-2tsi-110ps-allstar-2hand-tuev-08-28-temp-mfa-/3583322935-216-18475) | 8.950 € | 94.800 km · 2017 · 72186 Empfingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-25 02:23 | [BMW 118 1 Limousine 5-trg. 118 i Advantage](https://www.autoscout24.de/angebote/45937e0a-fcbf-4ffc-b986-3e0cca8e8ca9) | 9.990 € | 102.800 km · 2016 · 72581 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
