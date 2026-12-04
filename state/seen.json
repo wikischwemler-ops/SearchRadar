@@ -432,6 +432,14 @@
    "t": "2026-12-03T11:30:52+00:00",
    "m": false
   },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3589464076": {
+   "t": "2026-12-04T07:52:55+00:00",
+   "m": true
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3589678095": {
+   "t": "2026-12-04T07:52:49+00:00",
+   "m": false
+  },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:38b4a2e4-49da-49dc-ae3d-616570267883": {
    "t": "2026-11-21T21:06:26+00:00",
    "m": false
@@ -696,6 +704,18 @@
    "t": "2026-12-02T08:58:38+00:00",
    "m": false
   },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3589242670": {
+   "t": "2026-12-04T07:53:38+00:00",
+   "m": true
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3589290494": {
+   "t": "2026-12-04T07:53:26+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3589807530": {
+   "t": "2026-12-04T07:53:30+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
    "t": "2026-11-14T10:21:11+00:00",
    "m": false
@@ -827,6 +847,10 @@
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:cb5f9cd8-165a-4aa1-ac58-e5c08ea8a7b1": {
    "t": "2026-11-14T06:31:46+00:00",
    "m": false
+  },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:ce8568cf-a00b-414f-a948-14a33c449c58": {
+   "t": "2026-12-04T07:53:05+00:00",
+   "m": true
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:d108877b-5287-4b3f-b665-4683889a6f9f": {
    "t": "2026-12-02T08:58:25+00:00",
