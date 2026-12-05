@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-05T06:28:06+00:00 (UTC) · 89 active listings
+Updated: 2026-12-05T07:43:01+00:00 (UTC) · 87 active listings
 
 
 ## 💾 Electronics (5)
@@ -15,13 +15,12 @@ Updated: 2026-12-05T06:28:06+00:00 (UTC) · 89 active listings
 | 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 100 € | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 115 € | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
-## 🚲 Bikes (8)
+## 🚲 Bikes (7)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589584-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589588-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-12-04 07:52 | [Zwift Ride V2 Smart Frame – kaum benutzt – Top Zustand!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-v2-smart-frame-kaum-benutzt-top-zustand-/3589464076-217-8259) | 699 € | 69168 Wiesloch | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-01 10:51 | [Zwift Ride inklusive Wahoo KICKR CORE 2](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-inklusive-wahoo-kickr-core-2/3587260306-230-8939) | 1.020 € ▼ (was 1.050 €) | 73329 Kuchen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 17:06 | [Zwift Ride + Wahoo KICKR CORE 2 - WIE NEU, <100 km](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-wie-neu-100-km/3572468464-230-8889) | 1.099 € | 100 km · 70736 Fellbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
@@ -81,7 +80,7 @@ Updated: 2026-12-05T06:28:06+00:00 (UTC) · 89 active listings
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-## 🚗 Cars (28)
+## 🚗 Cars (27)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -93,7 +92,6 @@ Updated: 2026-12-05T06:28:06+00:00 (UTC) · 89 active listings
 | 2026-12-02 08:58 | [Bmw 116 i Sport Line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3587543485-216-9240) | 6.990 € ▼ (was 7.490 €) | 151.578 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-30 21:24 | [BMW 118 118 i Advantage*NAVI*SHZ*KLIMA*EURO 6*Tempomat](https://www.autoscout24.de/angebote/c56a7ead-e329-4bbf-94b1-05a692e6a535) | 9.450 € | 123.000 km · 2019 · 78050 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-29 17:47 | [Golf 1.0 TSI](https://www.kleinanzeigen.de/s-anzeige/golf-1-0-tsi/3585962567-216-7972) | 8.490 € | 85.000 km · 2017 · 68305 Mannheim | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-29 08:43 | [BMW 116 1 Limousine 5-trg. 116 i Advantage](https://www.autoscout24.de/angebote/47e6edee-0a41-4fa8-a11c-13f16ee030d6) | 8.999 € | 96.000 km · 2017 · 89564 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-28 01:57 | [Volkswagen Golf VII Lim. Allstar BMT 7 /SHZ/TEMP/PDC/TÜV/](https://www.autoscout24.de/angebote/e282ed59-24b1-4577-94e5-5584086ef41c) | 9.999 € | 89.000 km · 2016 · 76448 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-26 23:49 | [VW GOLF VII 1.2TSI 110PS ALLSTAR •2HAND•TÜV 08/28•TEMP•MFA•](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-2tsi-110ps-allstar-2hand-tuev-08-28-temp-mfa-/3583322935-216-18475) | 8.950 € | 94.800 km · 2017 · 72186 Empfingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-25 02:23 | [BMW 118 1 Limousine 5-trg. 118 i Advantage](https://www.autoscout24.de/angebote/45937e0a-fcbf-4ffc-b986-3e0cca8e8ca9) | 9.990 € | 102.800 km · 2016 · 72581 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
