@@ -2,8 +2,31 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-04T23:56:51+00:00 (UTC) · 82 active listings
+Updated: 2026-12-05T06:28:06+00:00 (UTC) · 89 active listings
 
+
+## 💾 Electronics (5)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-05 06:25 | [Samsung 970 EVO Plus NVMe SSD M.2 MZ-V7S1T0 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-nvme-ssd-m-2-mz-v7s1t0-1tb/3588006715-225-8259) | 115 € | 69168 Wiesloch | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1TB NVMe M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd/3590072690-225-1336) | 130 € | 45721 Haltern am See | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Nur 67 Betriebsstunden! Samsung 970 Evo Plus 1 TB](https://www.kleinanzeigen.de/s-anzeige/nur-67-betriebsstunden-samsung-970-evo-plus-1-tb/3590242806-225-6182) | 130 € | 85640 Putzbrunn | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 100 € | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 115 € | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+
+## 🚲 Bikes (8)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589584-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589588-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-12-04 07:52 | [Zwift Ride V2 Smart Frame – kaum benutzt – Top Zustand!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-v2-smart-frame-kaum-benutzt-top-zustand-/3589464076-217-8259) | 699 € | 69168 Wiesloch | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-01 10:51 | [Zwift Ride inklusive Wahoo KICKR CORE 2](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-inklusive-wahoo-kickr-core-2/3587260306-230-8939) | 1.020 € ▼ (was 1.050 €) | 73329 Kuchen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-11-15 17:06 | [Zwift Ride + Wahoo KICKR CORE 2 - WIE NEU, <100 km](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-wie-neu-100-km/3572468464-230-8889) | 1.099 € | 100 km · 70736 Fellbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
+| 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 07:40 | [GARMIN Rally RS210 Wattmess-System beidseitige Messung Shimano](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-wattmess-system-beidseitige-messung-shimano/3571191285-217-4506) | 540 € ▼ (was 600 €) | 64521 Groß-Gerau | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
 ## 👕 Clothing (48)
 
@@ -90,14 +113,3 @@ Updated: 2026-12-04T23:56:51+00:00 (UTC) · 82 active listings
 | 2026-11-14 06:31 | [Volkswagen Golf VII BMT Trendline](https://www.autoscout24.de/angebote/0b16c24e-059c-420b-ad76-231aae024506) | 8.490 € | 115.400 km · 2019 · 72622 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-13 16:18 | [Golf 7 (CL 1.2 TSI)](https://www.kleinanzeigen.de/s-anzeige/golf-7-cl-1-2-tsi-/3570217243-216-6687) | 7.500 € | 127.000 km · 2016 · 89269 Vöhringen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-12 01:31 | [Volkswagen Golf VII 1.2 TSI Lim. Comfortline BMT](https://www.autoscout24.de/angebote/25304292-7231-4438-a78d-591e9af9dbbe) | 9.990 € | 103.000 km · 2016 · 88630 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-
-## 🚲 Bikes (6)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-04 07:52 | [Zwift Ride V2 Smart Frame – kaum benutzt – Top Zustand!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-v2-smart-frame-kaum-benutzt-top-zustand-/3589464076-217-8259) | 699 € | 69168 Wiesloch | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-01 10:51 | [Zwift Ride inklusive Wahoo KICKR CORE 2](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-inklusive-wahoo-kickr-core-2/3587260306-230-8939) | 1.020 € ▼ (was 1.050 €) | 73329 Kuchen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-11-15 17:06 | [Zwift Ride + Wahoo KICKR CORE 2 - WIE NEU, <100 km](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-wie-neu-100-km/3572468464-230-8889) | 1.099 € | 100 km · 70736 Fellbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
-| 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 07:40 | [GARMIN Rally RS210 Wattmess-System beidseitige Messung Shimano](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-wattmess-system-beidseitige-messung-shimano/3571191285-217-4506) | 540 € ▼ (was 600 €) | 64521 Groß-Gerau | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
