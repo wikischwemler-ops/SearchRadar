@@ -1,0 +1,49 @@
+{
+  "_help": "PC parts, used, nationwide on Kleinanzeigen (shipped). Telegram topic 'Technik' is created by the bot (telegram_thread_id: auto).",
+  "topic": "Electronics",
+  "emoji": "💾",
+  "telegram_thread_id": "auto",
+  "telegram_topic_name": "Technik",
+  "enabled": true,
+  "defaults": {
+    "require_known": [
+      "price"
+    ],
+    "must_not_contain": [
+      "re:(?<!\\w)suche(?!\\w)",
+      "Gesuch",
+      "Ankauf",
+      "defekt",
+      "Tausch",
+      "Bundle",
+      "Laptop",
+      "Notebook",
+      "Galaxy"
+    ]
+  },
+  "searches": [
+    {
+      "name": "Samsung EVO M.2 NVMe SSD 1 TB (used)",
+      "_help": "970 EVO Plus, 990 EVO, 990 EVO Plus with 1 TB. No 850/860/870 EVO (2.5\" SATA), no 990 PRO, no other capacities.",
+      "urls": [
+        "https://www.kleinanzeigen.de/s-samsung-evo-1tb/k0"
+      ],
+      "filters": {
+        "min_price": 40,
+        "max_price": 130,
+        "title_must_contain": [
+          "re:(9[67]0|990)\\s*evo|evo\\s*(9[67]0|990)"
+        ],
+        "must_contain": [
+          "re:(?<![\\d,.])1\\s*tb|1000\\s*gb|1024\\s*gb"
+        ],
+        "must_not_contain": [
+          "re:(?<!\\w)pro(?!\\w)",
+          "re:(?<![\\d,.])(2|4|8)\\s*tb",
+          "re:(?<!\\d)(250|256|500|512)\\s*gb",
+          "HDD"
+        ]
+      }
+    }
+  ]
+}
