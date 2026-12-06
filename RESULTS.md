@@ -2,13 +2,14 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-06T13:28:59+00:00 (UTC) · 93 active listings
+Updated: 2026-12-06T21:54:34+00:00 (UTC) · 95 active listings
 
 
-## 💾 Electronics (7)
+## 💾 Electronics (8)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-06 21:51 | [Samsung 970 evo plus 1tb ssd Nvme M2 V-NAND SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-ssd-nvme-m2-v-nand-ssd/3592215795-225-6808) | 110 € | 90763 Fürth | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-06 13:25 | [Samsung SSD 970 EVO Plus 1TB NVMe M.2 SSD - TOP Zustand](https://www.kleinanzeigen.de/s-anzeige/samsung-ssd-970-evo-plus-1tb-nvme-m-2-ssd-top-zustand/3591803691-278-2162) | 130 € | 33104 Paderborn | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 17:11 | [Samsung 970 Evo Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb/3591010070-225-4904) | 120 € | 65189 Wiesbaden | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 06:25 | [Samsung 970 EVO Plus NVMe SSD M.2 MZ-V7S1T0 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-nvme-ssd-m-2-mz-v7s1t0-1tb/3588006715-225-8259) | 115 € | 69168 Wiesloch | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
@@ -17,10 +18,11 @@ Updated: 2026-12-06T13:28:59+00:00 (UTC) · 93 active listings
 | 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 100 € | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 115 € | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
-## 👕 Clothing (53)
+## 👕 Clothing (54)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Outdoorjacke Primaloft](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-primaloft/3591605612-160-9364) | 35 € | 79102 Freiburg im Breisgau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Terrex Xperior Crosscountry Ski Softshellweste 46](https://www.kleinanzeigen.de/s-anzeige/terrex-xperior-crosscountry-ski-softshellweste-46/3591639257-160-7257) | 39 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Trekkinghose blau Gr. S neuwertig](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-trekkinghose-blau-gr-s-neuwertig/3591766815-160-17132) | 30 € | 82041 Deisenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -35,7 +37,7 @@ Updated: 2026-12-06T13:28:59+00:00 (UTC) · 93 active listings
 | 2026-12-02 08:58 | [Super warme Winterjacke Adidas terrex](https://www.kleinanzeigen.de/s-anzeige/super-warme-winterjacke-adidas-terrex/3587902629-160-4258) | 49 € | 04109 Leipzig, Zentrum | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [Adidas Terrex Gore Tex pro hose- Hardshell hose](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-gore-tex-pro-hose-hardshell-hose/3587915817-160-3762) | 100 € | 99425 Weimar | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-01 10:52 | [Neu! Adidas Terrex CLIMAWARM Herren Winterjacke Gr. S Steppjacke](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-climawarm-herren-winterjacke-gr-s-steppjacke/3582122045-160-6098) | 50 € | 90599 Dietenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 65 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 62 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-29 17:47 | [DSV Adidas Terrex GER Winterhose](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-ger-winterhose/3585950518-160-1428) | 150 € | 58540 Meinerzhagen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-29 08:43 | [adidas Terrex Xploric Hardshell Outdoor Regenjacke Rain.Rdy](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xploric-hardshell-outdoor-regenjacke-rain-rdy/3518797838-160-3162) | 85 € | 30171 Südstadt-Bult | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-26 23:49 | [adidas TERREX Xperior Light Pants - olive strata 46 S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-light-pants-olive-strata-46-s/3583230966-160-7257) | 50 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -70,9 +72,8 @@ Updated: 2026-12-06T13:28:59+00:00 (UTC) · 93 active listings
 | 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 65 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 3 older matches on the web overview._
+_… 4 older matches on the web overview._
 
 ## 🚲 Bikes (5)
 
@@ -81,7 +82,7 @@ _… 3 older matches on the web overview._
 | 2026-12-06 13:25 | [Zwift Ride mit Wahoo KICKR CORE 2 + Zubehör – WIE NEU!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-zubehoer-wie-neu-/3591656803-230-5187) | 1.100 € | 67240 Bobenheim-Roxheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589584-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589588-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 688 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 | 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
 ## 🚗 Cars (28)
