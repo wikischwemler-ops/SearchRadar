@@ -1,0 +1,47 @@
+{
+  "_help": "Used Android tablet with USB-C video out (DisplayPort alt mode) to run Zwift and GoBalance on the TV via a USB-C-to-HDMI cable. Only Galaxy Tab S7/S8 (incl. +/Ultra) and Xiaomi Pad 6 - FE/Lite models have no video out. Kleinanzeigen, 50 km around Plochingen. Telegram topic 'Tablets' is created by the bot (telegram_thread_id: auto).",
+  "topic": "Tablets",
+  "emoji": "📱",
+  "telegram_thread_id": "auto",
+  "telegram_topic_name": "Tablets",
+  "enabled": true,
+  "notify_on_first_run": true,
+  "defaults": {
+    "require_known": [
+      "price"
+    ],
+    "check_details": true,
+    "must_not_contain": [
+      "re:(?<!\\w)suche(?!\\w)",
+      "Gesuch",
+      "Ankauf",
+      "Tausch",
+      "defekt",
+      "Bastler",
+      "Ersatzteil",
+      "Displaybruch",
+      "gesperrt"
+    ]
+  },
+  "searches": [
+    {
+      "name": "Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)",
+      "urls": [
+        "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/galaxy-tab-s7/k0c285l8389r50",
+        "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/galaxy-tab-s8/k0c285l8389r50",
+        "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/xiaomi-pad-6/k0c285l8389r50"
+      ],
+      "filters": {
+        "min_price": 120,
+        "max_price": 260,
+        "title_must_contain": [
+          "re:tab\\s*s\\s*[78](?![\\d.,])|(?<![a-z])pad\\s*6(?![\\w])"
+        ],
+        "must_not_contain": [
+          "re:(?<![a-z])fe(?![a-z])",
+          "re:(?<!\\w)lite(?!\\w)"
+        ]
+      }
+    }
+  ]
+}

@@ -74,7 +74,10 @@ class Runner:
     # ---- per search -------------------------------------------------------
     def run_search(self, topic: Topic, search: Search) -> None:
         sid = search.id
-        first_run = sid not in self.state.initialized and not self.s["notify_on_first_run"]
+        notify_first = search.notify_on_first_run
+        if notify_first is None:
+            notify_first = self.s["notify_on_first_run"]
+        first_run = sid not in self.state.initialized and not notify_first
         if first_run:
             print(f"[{sid}] first run: existing listings are marked as seen silently")
         found = new = matched = 0
