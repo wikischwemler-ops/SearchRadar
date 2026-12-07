@@ -25,6 +25,7 @@ class Search:
     name: str
     urls: list[str]
     filters: dict
+    notify_on_first_run: bool | None = None   # None = use settings.json
 
 
 @dataclass
@@ -92,6 +93,8 @@ def load_topics(directory: str) -> list[Topic]:
                 raise ValueError(f"{path}: every search needs 'name' and 'urls'")
             filters = merge_filters(t.defaults, s.get("filters", {}))
             t.searches.append(Search(id=f"{stem}/{s['name']}", name=s["name"],
-                                     urls=s["urls"], filters=filters))
+                                     urls=s["urls"], filters=filters,
+                                     notify_on_first_run=s.get("notify_on_first_run",
+                                                               raw.get("notify_on_first_run"))))
         topics.append(t)
     return topics

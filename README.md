@@ -122,6 +122,7 @@ Then run it once without the tick. From then on it runs hourly by itself.
   "telegram_topic_name": "Bekleidung", // name for an auto-created topic (optional)
   "telegram_chat_id": null,        // optional: other chat than TELEGRAM_CHAT_ID
   "enabled": true,                 // switch the whole topic on/off
+  "notify_on_first_run": true,     // optional: overrides settings.json for this topic (also per search)
   "defaults": {                    // merged into every search of this file
     "must_not_contain": ["Unfall", "defekt"],
     "require_known": ["price"],

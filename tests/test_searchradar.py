@@ -346,3 +346,26 @@ def test_hide_via_telegram_button_and_reply(tmp_path):
     saved = _j.load(open(args.hidden))
     assert saved["telegram_offset"] == 9 and len(saved["hidden"]) == 3
     assert "answerCallbackQuery" in calls and "setMessageReaction" in calls
+
+
+def test_tablet_search_criteria():
+    """Only tablets with USB-C video out: Galaxy Tab S7/S8 (+/Ultra) and Xiaomi Pad 6 - no FE/Lite, no iPad."""
+    topics = {t.file: t for t in load_topics(os.path.join(ROOT, "searches"))}
+    f = topics["tablets"].searches[0].filters
+    for title in ["Samsung Galaxy Tab S7 128 GB", "Galaxy Tab S7+ 5G 256GB", "Samsung Galaxy Tab S8 Ultra",
+                  "Tab S8 WiFi mit S Pen", "Xiaomi Pad 6 8/256 GB", "Xiaomi Mi Pad 6 Grau"]:
+        assert not filters.missing_title_keywords(title, f), title
+        assert not filters.excluded_by(title, f), title
+    for title in ["Apple iPad 6 32 GB", "Xiaomi Pad 6S Pro", "Samsung Galaxy Tab S6 Lite", "Galaxy Tab S9 FE",
+                  "Samsung Galaxy Tab S10", "Samsung Galaxy Tab S8.4 LTE"]:
+        assert filters.missing_title_keywords(title, f) or filters.excluded_by(title, f), title
+    for title in ["Galaxy Tab S7 FE 64GB", "Galaxy Tab S7FE 2021", "Samsung Galaxy Tab S7 Lite", "Suche Galaxy Tab S8",
+                  "Galaxy Tab S7 Display defekt"]:
+        assert filters.excluded_by(title, f), title
+    assert not filters.excluded_by("Galaxy Tab S7 sehr guter Zustand, Feiertag Abholung", f)
+
+
+def test_notify_on_first_run_per_topic():
+    topics = {t.file: t for t in load_topics(os.path.join(ROOT, "searches"))}
+    assert topics["tablets"].searches[0].notify_on_first_run is True    # topic-level override
+    assert topics["cars"].searches[0].notify_on_first_run is None       # falls back to settings.json
