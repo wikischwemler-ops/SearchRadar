@@ -292,6 +292,10 @@
    "t": "2026-12-08T04:22:21+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3593977426": {
+   "t": "2026-12-08T16:39:46+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -752,6 +756,10 @@
    "t": "2026-11-26T15:10:37+00:00",
    "m": false
   },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3583061157": {
+   "t": "2026-12-08T16:40:18+00:00",
+   "m": false
+  },
   "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3584282862": {
    "t": "2026-11-28T10:22:20+00:00",
    "m": true
@@ -810,6 +818,14 @@
   },
   "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3592901462": {
    "t": "2026-12-07T15:13:36+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3593532413": {
+   "t": "2026-12-08T16:40:29+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3593850207": {
+   "t": "2026-12-08T16:40:24+00:00",
    "m": false
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
@@ -1596,6 +1612,22 @@
    "t": "2026-12-08T04:23:00+00:00",
    "m": false
   },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3593511168": {
+   "t": "2026-12-08T16:40:41+00:00",
+   "m": false
+  },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3593767613": {
+   "t": "2026-12-08T16:40:41+00:00",
+   "m": true
+  },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3593924130": {
+   "t": "2026-12-08T16:40:40+00:00",
+   "m": false
+  },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3594019717": {
+   "t": "2026-12-08T16:40:40+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -1724,6 +1756,10 @@
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
   },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3589080077": {
+   "t": "2026-12-08T16:40:46+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3589382706": {
    "t": "2026-12-08T04:23:06+00:00",
    "m": false
@@ -1747,6 +1783,10 @@
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3591507681": {
    "t": "2026-12-08T04:23:16+00:00",
    "m": false
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3593993517": {
+   "t": "2026-12-08T16:40:46+00:00",
+   "m": true
   }
  },
  "errors": {
