@@ -2,8 +2,16 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-07T15:17:09+00:00 (UTC) · 96 active listings
+Updated: 2026-12-08T04:26:37+00:00 (UTC) · 97 active listings
 
+
+## 📱 Tablets (3)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 230 € | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
 ## 💾 Electronics (9)
 
@@ -16,8 +24,8 @@ Updated: 2026-12-07T15:17:09+00:00 (UTC) · 96 active listings
 | 2026-12-05 06:25 | [Samsung 970 EVO Plus NVMe SSD M.2 MZ-V7S1T0 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-nvme-ssd-m-2-mz-v7s1t0-1tb/3588006715-225-8259) | 115 € | 69168 Wiesloch | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 06:25 | [Samsung 970 EVO Plus 1TB NVMe M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd/3590072690-225-1336) | 130 € | 45721 Haltern am See | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-05 06:25 | [Nur 67 Betriebsstunden! Samsung 970 Evo Plus 1 TB](https://www.kleinanzeigen.de/s-anzeige/nur-67-betriebsstunden-samsung-970-evo-plus-1-tb/3590242806-225-6182) | 130 € | 85640 Putzbrunn | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 100 € | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 105 € ▼ (was 115 €) | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 150 € ▲ (was 100 €) | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 100 € ▼ (was 115 €) | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
 ## 🚗 Cars (28)
 
@@ -52,7 +60,7 @@ Updated: 2026-12-07T15:17:09+00:00 (UTC) · 96 active listings
 | 2026-11-13 16:18 | [Golf 7 (CL 1.2 TSI)](https://www.kleinanzeigen.de/s-anzeige/golf-7-cl-1-2-tsi-/3570217243-216-6687) | 7.500 € | 127.000 km · 2016 · 89269 Vöhringen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-12 01:31 | [Volkswagen Golf VII 1.2 TSI Lim. Comfortline BMT](https://www.autoscout24.de/angebote/25304292-7231-4438-a78d-591e9af9dbbe) | 9.990 € | 103.000 km · 2016 · 88630 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 
-## 👕 Clothing (54)
+## 👕 Clothing (52)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -82,8 +90,6 @@ Updated: 2026-12-07T15:17:09+00:00 (UTC) · 96 active listings
 | 2026-11-22 11:17 | [Adidas Terrex Jacke schwarz Größe S Top!!!!](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-jacke-schwarz-groesse-s-top-/3578996766-160-1863) | 25 € ▼ (was 48 €) | 40764 Langenfeld | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [Adidas Terrex Hardshellhose Neu Snowboarden Skifahren Tourengehen](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hardshellhose-neu-snowboarden-skifahren-tourengehen/3578571838-160-1015) | 80 € ▼ (was 150 €) | 59955 Winterberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [adidas Terrex Agravic Craphic Regen-Laufjacke Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-agravic-craphic-regen-laufjacke-gr-s/3578646947-160-9684) | 49 € | 10317 Lichtenberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-19 21:29 | [Adidas Terrex Fleecejacke grau Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-grau-herren/3576309826-160-6891) | 25 € ▼ (was 30 €) | 96050 Bamberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-19 21:29 | [Adidas Terrex Sporthose schwarz Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-sporthose-schwarz-groesse-s/3576312911-160-6891) | 15 € | 96050 Bamberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xploric Outdoot Shorts Herren Schwarz – Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xploric-outdoot-shorts-herren-schwarz-gr-xs/3575986342-160-4032) | 35 € ▼ (was 40 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xperior Hybrid Weste PrimaLoft Herren Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xperior-hybrid-weste-primaloft-herren-gr-xs/3576034186-160-4032) | 50 € ▼ (was 60 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-18 13:08 | [Adidas, Terrex, Jacke, Primaloft, schwarz, Größe S, neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-jacke-primaloft-schwarz-groesse-s-neu/3575094316-160-26017) | 50 € ▼ (was 65 €) | 09127 Gablenz | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -106,15 +112,17 @@ Updated: 2026-12-07T15:17:09+00:00 (UTC) · 96 active listings
 | 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 65 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 4 older matches on the web overview._
+_… 2 older matches on the web overview._
 
 ## 🚲 Bikes (5)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-06 13:25 | [Zwift Ride mit Wahoo KICKR CORE 2 + Zubehör – WIE NEU!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-zubehoer-wie-neu-/3591656803-230-5187) | 1.100 € | 67240 Bobenheim-Roxheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-06 13:25 | [Zwift Ride mit Wahoo KICKR CORE 2 + Zubehör – WIE NEU!](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-zubehoer-wie-neu-/3591656803-230-5187) | 1.000 € ▼ (was 1.100 €) | 67240 Bobenheim-Roxheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589584-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-05 06:24 | [Garmin Rally RS210 Powermeter Pedale SPD-SL – unter 50 km](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-pedale-spd-sl-unter-50-km/3590589588-217-6443) | 480 € | 50 km · 80331 Altstadt-Lehel | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 688 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 685 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 | 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
