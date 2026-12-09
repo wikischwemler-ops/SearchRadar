@@ -2,13 +2,15 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-09T06:57:00+00:00 (UTC) · 88 active listings
+Updated: 2026-12-09T16:38:33+00:00 (UTC) · 89 active listings
 
 
-## 👕 Clothing (52)
+## 👕 Clothing (53)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-09 16:35 | [Adidas Terrex Fleecejacke blau Neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-blau-neu-mit-etikett/3594581116-160-5412) | 44 € | 56564 Neuwied | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-09 16:35 | [Adidas Terrex Utilitas Daunenjacke Gr S lila gelb](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-daunenjacke-gr-s-lila-gelb/3594776054-160-3900) | 89 € | 04435 Schkeuditz | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 02:35 | [Adidas TERREX Techrock Flooce Wind Hooded Jacket - schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-flooce-wind-hooded-jacket-schwarz/3594077949-160-7658) | 45 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 02:35 | [Adidas Terrex Utilitas Regenjacke Lila Schwarz – Gr. S – Wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-regenjacke-lila-schwarz-gr-s-wie-neu/3594289030-160-29) | 55 € | 28359 Horn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -42,7 +44,6 @@ Updated: 2026-12-09T06:57:00+00:00 (UTC) · 88 active listings
 | 2026-11-18 13:07 | [DSV adidas Terrex Laufweste](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-laufweste/3575108198-160-6829) | 80 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 25 € | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-16 20:27 | [Daunenjacke von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenjacke-von-adidas-terrex/3573698118-160-5538) | 110 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 21:28 | [Adidas Terrex Fleecejacke mit Kapuze und Windstopper, grau Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-mit-kapuze-und-windstopper-grau-gr-s/3571639270-160-2091) | 35 € | 40219 Hafen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 17:04 | [Adidas Terrex National Geographic Hoodie Our Future Is Nature S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-national-geographic-hoodie-our-future-is-nature-s/3558042047-160-1858) | 45 € ▼ (was 50 €) | 40723 Hilden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Xperior 2L GORE-TEX Performance Laufjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-2l-gore-tex-performance-laufjacke/3559206388-160-1686) | 110 € ▼ (was 130 €) | 53639 Königswinter | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -58,9 +59,8 @@ Updated: 2026-12-09T06:57:00+00:00 (UTC) · 88 active listings
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 2 older matches on the web overview._
+_… 3 older matches on the web overview._
 
 ## 🚗 Cars (28)
 
@@ -102,7 +102,7 @@ _… 2 older matches on the web overview._
 | 2026-12-08 16:40 | [Samsung Galaxy Tab S7 (11 Zoll, 128 GB, Wi-Fi) + S Pen & Hülle](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-11-zoll-128-gb-wi-fi-s-pen-huelle/3593993517-285-20281) | 250 € | 73566 Bartholomä | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 230 € | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 220 € ▼ (was 230 €) | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
 ## 🚲 Bikes (4)
 
