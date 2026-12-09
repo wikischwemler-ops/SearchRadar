@@ -2,25 +2,8 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-09T02:39:14+00:00 (UTC) · 103 active listings
+Updated: 2026-12-09T02:39:14+00:00 (UTC) · 91 active listings
 
-
-## 💾 Electronics (12)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-09 02:35 | [Samsung 970 EVO - 1TB - Top - M.2 NVME SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-1tb-top-m-2-nvme-ssd/3594164918-225-473) | 105 € | 24211 Preetz | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-09 02:35 | [Samsung EVO 970 Plus 1TB SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-evo-970-plus-1tb-ssd/3594248429-225-8133) | 130 € | 74924 Neckarbischofsheim | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-08 16:40 | [Samsung SSD 970 Evo 1 TB](https://www.kleinanzeigen.de/s-anzeige/samsung-ssd-970-evo-1-tb/3593767613-225-6438) | 110 € | 81479 Thalk.Obersendl.-Forsten-Fürstenr.-Solln | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-07 15:13 | [Samsung 970 EVO 1TB M.2 NVMe SSD PCIe 2280 – 99% Health](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-1tb-m-2-nvme-ssd-pcie-2280-99-health/3593088309-225-2149) | 119 € | 47057 Duisburg-Mitte | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-06 21:51 | [Samsung 970 evo plus 1tb ssd Nvme M2 V-NAND SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-ssd-nvme-m2-v-nand-ssd/3592215795-225-6808) | 110 € | 90763 Fürth | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-06 13:25 | [Samsung SSD 970 EVO Plus 1TB NVMe M.2 SSD - TOP Zustand](https://www.kleinanzeigen.de/s-anzeige/samsung-ssd-970-evo-plus-1tb-nvme-m-2-ssd-top-zustand/3591803691-278-2162) | 115 € ▼ (was 130 €) | 33104 Paderborn | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 17:11 | [Samsung 970 Evo Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb/3591010070-225-4904) | 120 € | 65189 Wiesbaden | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 970 EVO Plus NVMe SSD M.2 MZ-V7S1T0 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-nvme-ssd-m-2-mz-v7s1t0-1tb/3588006715-225-8259) | 115 € | 69168 Wiesloch | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1TB NVMe M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd/3590072690-225-1336) | 130 € | 45721 Haltern am See | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Nur 67 Betriebsstunden! Samsung 970 Evo Plus 1 TB](https://www.kleinanzeigen.de/s-anzeige/nur-67-betriebsstunden-samsung-970-evo-plus-1-tb/3590242806-225-6182) | 130 € | 85640 Putzbrunn | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 990 EVO Plus 1TB](https://www.kleinanzeigen.de/s-anzeige/samsung-990-evo-plus-1tb/3590379908-225-9657) | 150 € ▲ (was 100 €) | 12489 Treptow | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-05 06:25 | [Samsung 970 EVO Plus 1Tb NVMe SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-ssd/3590587814-225-7049) | 100 € ▼ (was 115 €) | 86405 Meitingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
 ## 👕 Clothing (54)
 

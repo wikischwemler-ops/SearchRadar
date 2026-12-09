@@ -1,5 +1,5 @@
 {
-  "_help": "PC parts, used, nationwide on Kleinanzeigen (shipped). Telegram topic 'Technik' is created by the bot (telegram_thread_id: auto).",
+  "_help": "PC parts, used, on Kleinanzeigen. Telegram topic 'Technik' is created by the bot (telegram_thread_id: auto).",
   "topic": "Electronics",
   "emoji": "💾",
   "telegram_thread_id": "auto",
@@ -24,9 +24,9 @@
   "searches": [
     {
       "name": "Samsung EVO M.2 NVMe SSD 1 TB (used)",
-      "_help": "970 EVO Plus, 990 EVO, 990 EVO Plus with 1 TB. No 850/860/870 EVO (2.5\" SATA), no 990 PRO, no other capacities.",
+      "_help": "970 EVO Plus, 990 EVO, 990 EVO Plus with 1 TB. No 850/860/870 EVO (2.5\" SATA), no 990 PRO, no other capacities. Only within 50 km of 73207 Plochingen.",
       "urls": [
-        "https://www.kleinanzeigen.de/s-samsung-evo-1tb/k0"
+        "https://www.kleinanzeigen.de/s-plochingen/samsung-evo-1tb/k0l8389r50"
       ],
       "filters": {
         "min_price": 40,
