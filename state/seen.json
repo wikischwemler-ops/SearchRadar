@@ -312,6 +312,10 @@
    "t": "2026-12-10T06:51:03+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3595838163": {
+   "t": "2026-12-11T00:05:26+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -514,6 +518,18 @@
   },
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3592920603": {
    "t": "2026-12-07T15:13:12+00:00",
+   "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3595321854": {
+   "t": "2026-12-11T00:05:33+00:00",
+   "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3595709944": {
+   "t": "2026-12-11T00:05:33+00:00",
+   "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3595850703": {
+   "t": "2026-12-11T00:05:33+00:00",
    "m": false
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
@@ -980,6 +996,10 @@
    "t": "2026-11-13T16:18:54+00:00",
    "m": true
   },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:af84efa8-d51c-4c2d-b868-db684f0f7c32": {
+   "t": "2026-12-11T00:05:37+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:b1bbdd58-fdaf-49aa-97d6-76e0f7cef42c": {
    "t": "2026-11-12T18:17:39+00:00",
    "m": true
@@ -1092,8 +1112,16 @@
    "t": "2026-12-03T11:31:10+00:00",
    "m": true
   },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3591049615": {
+   "t": "2026-12-11T00:05:55+00:00",
+   "m": true
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3591306905": {
    "t": "2026-12-05T23:14:47+00:00",
+   "m": true
+  },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3595631967": {
+   "t": "2026-12-11T00:05:50+00:00",
    "m": true
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3518797838": {
@@ -1426,6 +1454,10 @@
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3594776054": {
    "t": "2026-12-09T16:35:13+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3595851821": {
+   "t": "2026-12-11T00:06:11+00:00",
    "m": true
   },
   "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3379175594": {
