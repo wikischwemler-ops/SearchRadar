@@ -316,6 +316,10 @@
    "t": "2026-12-11T00:05:26+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3595957458": {
+   "t": "2026-12-11T14:59:14+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -531,6 +535,10 @@
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3595850703": {
    "t": "2026-12-11T00:05:33+00:00",
    "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3596177275": {
+   "t": "2026-12-11T14:59:23+00:00",
+   "m": true
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
    "t": "2026-12-04T23:54:09+00:00",
@@ -874,6 +882,14 @@
   },
   "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3594772187": {
    "t": "2026-12-09T16:35:02+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3596126698": {
+   "t": "2026-12-11T14:59:42+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3596273509": {
+   "t": "2026-12-11T14:59:42+00:00",
    "m": false
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
@@ -1460,6 +1476,26 @@
    "t": "2026-12-11T00:06:11+00:00",
    "m": true
   },
+  "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
+   "t": "2026-12-11T14:59:50+00:00",
+   "m": false
+  },
+  "clothing/Salomon wool hoodie – men, size S, black|kleinanzeigen:2459404245": {
+   "t": "2026-12-11T14:59:53+00:00",
+   "m": false
+  },
+  "clothing/Salomon wool hoodie – men, size S, black|kleinanzeigen:2871249183": {
+   "t": "2026-12-11T14:59:53+00:00",
+   "m": false
+  },
+  "clothing/Salomon wool hoodie – men, size S, black|kleinanzeigen:3537015665": {
+   "t": "2026-12-11T14:59:53+00:00",
+   "m": false
+  },
+  "clothing/Salomon wool hoodie – men, size S, black|kleinanzeigen:3573313125": {
+   "t": "2026-12-11T14:59:53+00:00",
+   "m": false
+  },
   "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3379175594": {
    "t": "2026-12-09T06:53:40+00:00",
    "m": false
@@ -1947,6 +1983,8 @@
   "cars/BMW 1er – petrol, ≤ 10k €",
   "cars/VW Golf 7 – petrol, ≤ 10k €",
   "clothing/Adidas Terrex – men, size S",
+  "clothing/Salomon Outspeed Wool Hoodie – men, size S, black",
+  "clothing/Salomon wool hoodie – men, size S, black",
   "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)",
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)"
  ]
