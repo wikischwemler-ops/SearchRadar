@@ -1,5 +1,5 @@
 {
-  "_help": "Adidas Terrex men's clothing (no shoes) in size S, nationwide (clothing is shipped). Kleinanzeigen URL already filters Herrenbekleidung + size S. eBay.de blocks GitHub runners (HTTP 403) - search disabled until the eBay API is set up. Telegram topic 'Bekleidung' is created by the bot (telegram_thread_id: auto).",
+  "_help": "Men's clothing in size S, nationwide (clothing is shipped): Adidas Terrex and the Salomon Outspeed Wool Hoodie (black). Kleinanzeigen URLs already filter Herrenbekleidung + size S. eBay.de blocks GitHub runners (HTTP 403) - search disabled until the eBay API is set up. Telegram topic 'Bekleidung' is created by the bot (telegram_thread_id: auto).",
   "topic": "Clothing",
   "emoji": "👕",
   "telegram_thread_id": "auto",
@@ -61,6 +61,56 @@
         ],
         "must_contain": [
           "re:(?<!\\w)(gr\\.?|größe|grösse|groesse|size)\\s*:?\\s*(s|small)(?![\\w-])|(?<![\\w/])s\\s*/\\s*m(?![\\w/])"
+        ]
+      }
+    },
+    {
+      "name": "Salomon Outspeed Wool Hoodie – men, size S, black",
+      "_help": "Exact model (2020/21, sold out in shops; also sold as 'Outpeak Wool'/'Essential Wool').",
+      "urls": [
+        "https://www.kleinanzeigen.de/s-kleidung-herren/salomon-outspeed/k0c160+kleidung_herren.groesse_s:s"
+      ],
+      "filters": {
+        "min_price": 1,
+        "max_price": 100,
+        "title_must_contain": [
+          "Salomon"
+        ],
+        "must_contain": [
+          [
+            "schwarz",
+            "black",
+            "deep black"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Salomon wool hoodie – men, size S, black",
+      "_help": "Catches listings that don't name the model 'Outspeed'.",
+      "urls": [
+        "https://www.kleinanzeigen.de/s-kleidung-herren/salomon-hoodie/k0c160+kleidung_herren.groesse_s:s"
+      ],
+      "filters": {
+        "min_price": 1,
+        "max_price": 100,
+        "title_must_contain": [
+          "Salomon"
+        ],
+        "must_contain": [
+          [
+            "Outspeed",
+            "Outpeak",
+            "Essential Wool",
+            "Wolle",
+            "Wool",
+            "Merino"
+          ],
+          [
+            "schwarz",
+            "black",
+            "deep black"
+          ]
         ]
       }
     }
