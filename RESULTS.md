@@ -2,8 +2,39 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-11T15:03:32+00:00 (UTC) · 88 active listings
+Updated: 2026-12-12T07:46:25+00:00 (UTC) · 86 active listings
 
+
+## 🚗 Cars (26)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-12 07:42 | [Volkswagen Golf VII Lim. 1.2 TSI Trendline](https://www.autoscout24.de/angebote/6b18559e-0e9e-4462-a631-ce7ba4f70bd9) | 8.990 € | 103.000 km · 2016 · 86470 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-12-11 00:05 | [Verkaufe Golf VII, 1.4 TSI BMT Highline](https://www.kleinanzeigen.de/s-anzeige/verkaufe-golf-vii-1-4-tsi-bmt-highline/3591049615-216-8755) | 9.800 € | 123.000 km · 2016 · 74743 Seckach | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 8.250 € | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-09 02:35 | [Volkswagen Golf 1.4 TSI Lim. Highl. XENON NAVI PDC SHZ BT](https://www.autoscout24.de/angebote/0695ebe2-cbc6-4e61-9404-a529edac1d09) | 9.690 € | 158.100 km · 2016 · 73061 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-05 23:14 | [VW Golf 7 1.2 TSI 1. Hand](https://www.kleinanzeigen.de/s-anzeige/vw-golf-7-1-2-tsi-1-hand/3591306905-216-7315) | 8.750 € ▼ (was 8.900 €) | 119.000 km · 2016 · 87700 Memmingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-04 07:53 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3589242670-216-9240) | 9.300 € | 116.300 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-12-03 11:31 | [BMW 118 i Limo Advantage 1HD Navi LED Scheckheft](https://www.autoscout24.de/angebote/c510f449-346c-49f9-9ff0-ebb1f85afbb9) | 9.990 € | 99.000 km · 2017 · 74670 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
+| 2026-12-03 11:31 | [VOLKSWAGEN GOLF 7 ALLSTAR // AHK_TEMPOMAT_PDC_SH_](https://www.kleinanzeigen.de/s-anzeige/volkswagen-golf-7-allstar-ahk-tempomat-pdc-sh-/3586767688-216-8154) | 9.990 € | 96.500 km · 2017 · 72108 Rottenburg am Neckar | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-26 23:49 | [VW GOLF VII 1.2TSI 110PS ALLSTAR •2HAND•TÜV 08/28•TEMP•MFA•](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-2tsi-110ps-allstar-2hand-tuev-08-28-temp-mfa-/3583322935-216-18475) | 8.950 € | 94.800 km · 2017 · 72186 Empfingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-25 02:23 | [BMW 118 1 Limousine 5-trg. 118 i Advantage](https://www.autoscout24.de/angebote/45937e0a-fcbf-4ffc-b986-3e0cca8e8ca9) | 9.990 € | 102.800 km · 2016 · 72581 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 9.490 € ▼ (was 9.900 €) | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.600 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:06 | [Bmw 118i, Klima, Navigation, Scheckheft](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-klima-navigation-scheckheft/3578603074-216-8800) | 8.500 € ▼ (was 8.900 €) | 158.000 km · 2017 · 75015 Bretten | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
+| 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-21 21:06 | [BMW 116 116i](https://www.autoscout24.de/angebote/4a5231f0-d936-4b18-b6e9-a6f373ac5e73) | 8.000 € | 128.000 km · 2016 · 74613 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-17 03:49 | [Volkswagen Golf VII Lim. Comfortline BMT/Start-Stop](https://www.autoscout24.de/angebote/2d8fc33e-af34-4154-a55a-8334f631052b) | 9.990 € | 112.692 km · 2017 · 74336 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-14 06:31 | [Volkswagen Golf VII DSG 1.4 TSI Comfort Navi ACC RFK PDC LM](https://www.autoscout24.de/angebote/fae7cd75-3cd4-4141-970b-b8a8bacdbf3f) | 8.985 € ▼ (was 9.685 €) | 140.111 km · 2017 · 77855 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-14 06:31 | [Volkswagen Golf VW Golf 7 1.0 TSI Sondermodell Sound, AHK,ACC, APP connect](https://www.autoscout24.de/angebote/32b55f75-e520-4738-a73b-c2ad147fbf35) | 9.900 € | 77.000 km · 2017 · 73095 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-14 06:31 | [Volkswagen Golf VII BMT Trendline](https://www.autoscout24.de/angebote/0b16c24e-059c-420b-ad76-231aae024506) | 8.490 € | 115.400 km · 2019 · 72622 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+| 2026-11-12 01:31 | [Volkswagen Golf VII 1.2 TSI Lim. Comfortline BMT](https://www.autoscout24.de/angebote/25304292-7231-4438-a78d-591e9af9dbbe) | 9.990 € | 103.000 km · 2016 · 88630 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 
 ## 🚲 Bikes (4)
 
@@ -14,7 +45,7 @@ Updated: 2026-12-11T15:03:32+00:00 (UTC) · 88 active listings
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 689 € |  | Garmin Rally RS210 – new price (idealo) | idealo |
 | 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
-## 👕 Clothing (53)
+## 👕 Clothing (51)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -24,11 +55,9 @@ Updated: 2026-12-11T15:03:32+00:00 (UTC) · 88 active listings
 | 2026-12-09 02:35 | [Adidas TERREX Techrock Flooce Wind Hooded Jacket - schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-flooce-wind-hooded-jacket-schwarz/3594077949-160-7658) | 45 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 02:35 | [Adidas Terrex Utilitas Regenjacke Lila Schwarz – Gr. S – Wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-regenjacke-lila-schwarz-gr-s-wie-neu/3594289030-160-29) | 55 € | 28359 Horn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-06 13:25 | [Adidas Terrex Outdoorjacke Primaloft](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-primaloft/3591605612-160-9364) | 35 € | 79102 Freiburg im Breisgau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Terrex Xperior Crosscountry Ski Softshellweste 46](https://www.kleinanzeigen.de/s-anzeige/terrex-xperior-crosscountry-ski-softshellweste-46/3591639257-160-7257) | 39 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Trekkinghose blau Gr. S neuwertig](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-trekkinghose-blau-gr-s-neuwertig/3591766815-160-17132) | 30 € | 82041 Deisenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-05 17:11 | [Adidas Terrex MyShelter PrimeLoft Herbst/Winter Jacke weiß Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-myshelter-primeloft-herbst-winter-jacke-weiss-gr-s/3590825417-160-6817) | 75 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-05 17:11 | [Adidas Terrex Winterjacke beige Größe S Neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-winterjacke-beige-groesse-s-neu-mit-etikett/3591198308-160-6591) | 78 € ▼ (was 80 €) | 92339 Beilngries | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-04 16:58 | [Adidas Terrex Outdoorhose in Braun mit Gürtel Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorhose-in-braun-mit-guertel-gr-s/3589959196-160-3718) | 20 € | 99867 Gotha | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-03 11:31 | [Adidas Terrex x National Geographic Wanderhose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-national-geographic-wanderhose-neu-mit-etikett/3588330383-160-6798) | 50 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-03 11:31 | [DSV adidas terrex Herren Gr.S - M Biathlon Langlauf Nordisch](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-herren-gr-s-m-biathlon-langlauf-nordisch/3588664718-160-8654) | 149 € | 72469 Meßstetten | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -68,39 +97,10 @@ Updated: 2026-12-11T15:03:32+00:00 (UTC) · 88 active listings
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 3 older matches on the web overview._
-
-## 🚗 Cars (26)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-11 00:05 | [Verkaufe Golf VII, 1.4 TSI BMT Highline](https://www.kleinanzeigen.de/s-anzeige/verkaufe-golf-vii-1-4-tsi-bmt-highline/3591049615-216-8755) | 9.800 € | 123.000 km · 2016 · 74743 Seckach | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 8.250 € | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-09 02:35 | [Volkswagen Golf 1.4 TSI Lim. Highl. XENON NAVI PDC SHZ BT](https://www.autoscout24.de/angebote/0695ebe2-cbc6-4e61-9404-a529edac1d09) | 9.690 € | 158.100 km · 2016 · 73061 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-05 23:14 | [VW Golf 7 1.2 TSI 1. Hand](https://www.kleinanzeigen.de/s-anzeige/vw-golf-7-1-2-tsi-1-hand/3591306905-216-7315) | 8.750 € ▼ (was 8.900 €) | 119.000 km · 2016 · 87700 Memmingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-04 07:53 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3589242670-216-9240) | 9.300 € | 116.300 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-12-03 11:31 | [BMW 118 i Limo Advantage 1HD Navi LED Scheckheft](https://www.autoscout24.de/angebote/c510f449-346c-49f9-9ff0-ebb1f85afbb9) | 9.990 € | 99.000 km · 2017 · 74670 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-12-03 11:31 | [VOLKSWAGEN GOLF 7 ALLSTAR // AHK_TEMPOMAT_PDC_SH_](https://www.kleinanzeigen.de/s-anzeige/volkswagen-golf-7-allstar-ahk-tempomat-pdc-sh-/3586767688-216-8154) | 9.990 € | 96.500 km · 2017 · 72108 Rottenburg am Neckar | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-30 21:24 | [BMW 118 118 i Advantage*NAVI*SHZ*KLIMA*EURO 6*Tempomat](https://www.autoscout24.de/angebote/c56a7ead-e329-4bbf-94b1-05a692e6a535) | 9.450 € | 123.000 km · 2019 · 78050 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-26 23:49 | [VW GOLF VII 1.2TSI 110PS ALLSTAR •2HAND•TÜV 08/28•TEMP•MFA•](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-2tsi-110ps-allstar-2hand-tuev-08-28-temp-mfa-/3583322935-216-18475) | 8.950 € | 94.800 km · 2017 · 72186 Empfingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-25 02:23 | [BMW 118 1 Limousine 5-trg. 118 i Advantage](https://www.autoscout24.de/angebote/45937e0a-fcbf-4ffc-b986-3e0cca8e8ca9) | 9.990 € | 102.800 km · 2016 · 72581 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 9.490 € ▼ (was 9.900 €) | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.600 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:06 | [Bmw 118i, Klima, Navigation, Scheckheft](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-klima-navigation-scheckheft/3578603074-216-8800) | 8.500 € ▼ (was 8.900 €) | 158.000 km · 2017 · 75015 Bretten | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-21 21:06 | [BMW 116 116i](https://www.autoscout24.de/angebote/4a5231f0-d936-4b18-b6e9-a6f373ac5e73) | 8.000 € | 128.000 km · 2016 · 74613 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-17 03:49 | [Volkswagen Golf VII Lim. Comfortline BMT/Start-Stop](https://www.autoscout24.de/angebote/2d8fc33e-af34-4154-a55a-8334f631052b) | 9.990 € | 112.692 km · 2017 · 74336 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-14 06:31 | [Volkswagen Golf VII DSG 1.4 TSI Comfort Navi ACC RFK PDC LM](https://www.autoscout24.de/angebote/fae7cd75-3cd4-4141-970b-b8a8bacdbf3f) | 8.985 € ▼ (was 9.685 €) | 140.111 km · 2017 · 77855 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-14 06:31 | [Volkswagen Golf VW Golf 7 1.0 TSI Sondermodell Sound, AHK,ACC, APP connect](https://www.autoscout24.de/angebote/32b55f75-e520-4738-a73b-c2ad147fbf35) | 9.900 € | 77.000 km · 2017 · 73095 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-14 06:31 | [Volkswagen Golf VII BMT Trendline](https://www.autoscout24.de/angebote/0b16c24e-059c-420b-ad76-231aae024506) | 8.490 € | 115.400 km · 2019 · 72622 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-12 01:31 | [Volkswagen Golf VII 1.2 TSI Lim. Comfortline BMT](https://www.autoscout24.de/angebote/25304292-7231-4438-a78d-591e9af9dbbe) | 9.990 € | 103.000 km · 2016 · 88630 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
+_… 1 older matches on the web overview._
 
 ## 📱 Tablets (5)
 
