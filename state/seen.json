@@ -320,6 +320,10 @@
    "t": "2026-12-11T14:59:14+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3596949232": {
+   "t": "2026-12-13T00:02:43+00:00",
+   "m": true
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -563,6 +567,10 @@
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:4a5231f0-d936-4b18-b6e9-a6f373ac5e73": {
    "t": "2026-11-21T21:06:03+00:00",
    "m": true
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:8335cd32-6b1a-4056-9525-21d75e131f8e": {
+   "t": "2026-12-13T00:03:11+00:00",
+   "m": false
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:83b9068f-bf74-4529-8b7a-cc0a507fd373": {
    "t": "2026-11-21T21:06:13+00:00",
@@ -896,6 +904,14 @@
    "t": "2026-12-12T07:42:34+00:00",
    "m": false
   },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3597557534": {
+   "t": "2026-12-13T00:03:25+00:00",
+   "m": false
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3597590946": {
+   "t": "2026-12-13T00:03:20+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
    "t": "2026-11-14T10:21:11+00:00",
    "m": false
@@ -1150,6 +1166,10 @@
   },
   "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3595631967": {
    "t": "2026-12-11T00:05:50+00:00",
+   "m": true
+  },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3597335309": {
+   "t": "2026-12-13T00:03:05+00:00",
    "m": true
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3518797838": {
@@ -1487,6 +1507,18 @@
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3595851821": {
    "t": "2026-12-11T00:06:11+00:00",
    "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3596913424": {
+   "t": "2026-12-13T00:03:31+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3597319582": {
+   "t": "2026-12-13T00:03:29+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3597448596": {
+   "t": "2026-12-13T00:03:28+00:00",
+   "m": false
   },
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
    "t": "2026-12-11T14:59:50+00:00",
