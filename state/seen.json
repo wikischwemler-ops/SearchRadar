@@ -324,6 +324,10 @@
    "t": "2026-12-13T00:02:43+00:00",
    "m": true
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3598087701": {
+   "t": "2026-12-13T13:23:09+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -542,6 +546,14 @@
   },
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3596177275": {
    "t": "2026-12-11T14:59:23+00:00",
+   "m": true
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3597781987": {
+   "t": "2026-12-13T13:23:22+00:00",
+   "m": true
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3597900197": {
+   "t": "2026-12-13T13:23:21+00:00",
    "m": true
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
@@ -819,6 +831,10 @@
   "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3584333489": {
    "t": "2026-11-28T10:22:13+00:00",
    "m": true
+  },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3586022360": {
+   "t": "2026-12-13T13:23:44+00:00",
+   "m": false
   },
   "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3586293945": {
    "t": "2026-11-30T00:08:34+00:00",
@@ -1519,6 +1535,18 @@
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3597448596": {
    "t": "2026-12-13T00:03:28+00:00",
    "m": false
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3598079689": {
+   "t": "2026-12-13T13:23:54+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3598093053": {
+   "t": "2026-12-13T13:23:53+00:00",
+   "m": false
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3598098155": {
+   "t": "2026-12-13T13:23:53+00:00",
+   "m": true
   },
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
    "t": "2026-12-11T14:59:50+00:00",
