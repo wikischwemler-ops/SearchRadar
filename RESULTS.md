@@ -2,13 +2,14 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-13T13:27:34+00:00 (UTC) · 89 active listings
+Updated: 2026-12-14T05:06:45+00:00 (UTC) · 87 active listings
 
 
 ## 👕 Clothing (52)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-14 05:02 | [Adidas Terrex Insulation Jacke Climawarm](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-insulation-jacke-climawarm/3598879559-160-2229) | 50 € | 39108 Magdeburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Adidas Terrex Daunenjacke Jungs/Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-jungs-herren/3598079689-160-9428) | 50 € | 20255 Hamburg Eimsbüttel (Stadtteil) | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Outdoorjacke Adidas Terrex, Gr.S in oliv/schwarz, wasserabweisend](https://www.kleinanzeigen.de/s-anzeige/outdoorjacke-adidas-terrex-gr-s-in-oliv-schwarz-wasserabweisend/3598098155-160-7658) | 30 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 00:03 | [Funktionsjacke Terrex Xperior Varilite Hybrid PrimaLoft](https://www.kleinanzeigen.de/s-anzeige/funktionsjacke-terrex-xperior-varilite-hybrid-primaloft/3596913424-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -16,7 +17,6 @@ Updated: 2026-12-13T13:27:34+00:00 (UTC) · 89 active listings
 | 2026-12-11 00:06 | [ADIDAS Ultimate365 Tour Climaproof+ S Regenhose Terrex Hose](https://www.kleinanzeigen.de/s-anzeige/adidas-ultimate365-tour-climaproof-s-regenhose-terrex-hose/3595851821-160-3836) | 50 € | 01099 Neustadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 16:35 | [Adidas Terrex Fleecejacke blau Neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-blau-neu-mit-etikett/3594581116-160-5412) | 42 € ▼ (was 44 €) | 56564 Neuwied | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 16:35 | [Adidas Terrex Utilitas Daunenjacke Gr S lila gelb](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-daunenjacke-gr-s-lila-gelb/3594776054-160-3900) | 89 € | 04435 Schkeuditz | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-09 02:35 | [Adidas TERREX Techrock Flooce Wind Hooded Jacket - schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-flooce-wind-hooded-jacket-schwarz/3594077949-160-7658) | 45 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 02:35 | [Adidas Terrex Utilitas Regenjacke Lila Schwarz – Gr. S – Wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-regenjacke-lila-schwarz-gr-s-wie-neu/3594289030-160-29) | 55 € | 28359 Horn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Terrex Xperior Crosscountry Ski Softshellweste 46](https://www.kleinanzeigen.de/s-anzeige/terrex-xperior-crosscountry-ski-softshellweste-46/3591639257-160-7257) | 39 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -54,7 +54,7 @@ Updated: 2026-12-13T13:27:34+00:00 (UTC) · 89 active listings
 | 2026-11-14 08:05 | [Herren Adidas -Terrex - Jacke](https://www.kleinanzeigen.de/s-anzeige/herren-adidas-terrex-jacke/3565873031-160-6542) | 60 € | 84079 Bruckberg bei Landshut | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS TERREX Terrex Xperior Climawarm+ Down M Daunenjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-terrex-xperior-climawarm-down-m-daunenjacke/3566140464-160-7257) | 119 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 65 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 60 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -73,18 +73,16 @@ _… 2 older matches on the web overview._
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 689 € |  | Garmin Rally RS210 – new price (idealo) | idealo |
 | 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
-## 🚗 Cars (27)
+## 🚗 Cars (25)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-13 00:03 | [VW Golf VII 1.4 TSI BMT, Bj. 2016](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-4-tsi-bmt-bj-2016/3597335309-216-8755) | 9.800 € | 123.000 km · 2016 · 74743 Seckach | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-12 07:42 | [Volkswagen Golf VII Lim. 1.2 TSI Trendline](https://www.autoscout24.de/angebote/6b18559e-0e9e-4462-a631-ce7ba4f70bd9) | 8.990 € | 103.000 km · 2016 · 86470 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-12-11 00:05 | [Verkaufe Golf VII, 1.4 TSI BMT Highline](https://www.kleinanzeigen.de/s-anzeige/verkaufe-golf-vii-1-4-tsi-bmt-highline/3591049615-216-8755) | 9.800 € | 123.000 km · 2016 · 74743 Seckach | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 8.250 € | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-09 02:35 | [Volkswagen Golf 1.4 TSI Lim. Highl. XENON NAVI PDC SHZ BT](https://www.autoscout24.de/angebote/0695ebe2-cbc6-4e61-9404-a529edac1d09) | 9.690 € | 158.100 km · 2016 · 73061 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-05 23:14 | [VW Golf 7 1.2 TSI 1. Hand](https://www.kleinanzeigen.de/s-anzeige/vw-golf-7-1-2-tsi-1-hand/3591306905-216-7315) | 8.750 € ▼ (was 8.900 €) | 119.000 km · 2016 · 87700 Memmingen | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3589242670-216-9240) | 9.300 € | 116.300 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-03 11:31 | [BMW 118 i Limo Advantage 1HD Navi LED Scheckheft](https://www.autoscout24.de/angebote/c510f449-346c-49f9-9ff0-ebb1f85afbb9) | 9.990 € | 99.000 km · 2017 · 74670 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
