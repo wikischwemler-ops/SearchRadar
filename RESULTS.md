@@ -2,13 +2,15 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-14T05:06:45+00:00 (UTC) · 87 active listings
+Updated: 2026-12-14T22:35:54+00:00 (UTC) · 90 active listings
 
 
-## 👕 Clothing (52)
+## 👕 Clothing (54)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-14 22:32 | [ultraleichtes ADIDAS TERREX singlet / tank Mesh hell Blau S *TOP*](https://www.kleinanzeigen.de/s-anzeige/ultraleichtes-adidas-terrex-singlet-tank-mesh-hell-blau-s-top-/3598908909-160-6807) | 20 € | 90762 Fürth | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-14 22:31 | [adidas Terrex Xploric Rain.Rdy Regenjacke Herren S wasserdicht](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xploric-rain-rdy-regenjacke-herren-s-wasserdicht/3599184567-160-3162) | 85 € | 30171 Südstadt-Bult | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 05:02 | [Adidas Terrex Insulation Jacke Climawarm](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-insulation-jacke-climawarm/3598879559-160-2229) | 50 € | 39108 Magdeburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Adidas Terrex Daunenjacke Jungs/Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-jungs-herren/3598079689-160-9428) | 50 € | 20255 Hamburg Eimsbüttel (Stadtteil) | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Outdoorjacke Adidas Terrex, Gr.S in oliv/schwarz, wasserabweisend](https://www.kleinanzeigen.de/s-anzeige/outdoorjacke-adidas-terrex-gr-s-in-oliv-schwarz-wasserabweisend/3598098155-160-7658) | 30 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -41,7 +43,7 @@ Updated: 2026-12-14T05:06:45+00:00 (UTC) · 87 active listings
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xploric Outdoot Shorts Herren Schwarz – Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xploric-outdoot-shorts-herren-schwarz-gr-xs/3575986342-160-4032) | 35 € ▼ (was 40 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xperior Hybrid Weste PrimaLoft Herren Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xperior-hybrid-weste-primaloft-herren-gr-xs/3576034186-160-4032) | 50 € ▼ (was 60 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-18 13:07 | [DSV adidas Terrex Regenjacke](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-regenjacke/3575106625-160-6829) | 150 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 25 € | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 20 € ▼ (was 25 €) | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 21:28 | [Adidas Terrex Fleecejacke mit Kapuze und Windstopper, grau Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-mit-kapuze-und-windstopper-grau-gr-s/3571639270-160-2091) | 35 € | 40219 Hafen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 17:04 | [Adidas Terrex National Geographic Hoodie Our Future Is Nature S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-national-geographic-hoodie-our-future-is-nature-s/3558042047-160-1858) | 45 € ▼ (was 50 €) | 40723 Hilden | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -57,16 +59,15 @@ Updated: 2026-12-14T05:06:45+00:00 (UTC) · 87 active listings
 | 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 60 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 2 older matches on the web overview._
+_… 4 older matches on the web overview._
 
-## 🚲 Bikes (6)
+## 🚲 Bikes (7)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-13 13:23 | [Zwift Ride Indoor Bike mit Wahoo Kickr Core Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-indoor-bike-mit-wahoo-kickr-core-smart-trainer/3597781987-230-5209) | 850 € | 76751 Jockgrim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride Smart Bike Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-trainer/3598950760-230-7126) | 850 € | 86877 Walkertshofen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.099 € | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-13 13:23 | [Zwift Ride Zwift bike mit Wahoo kickr core](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-zwift-bike-mit-wahoo-kickr-core/3597900197-230-8872) | 950 € | 73278 Schlierbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
