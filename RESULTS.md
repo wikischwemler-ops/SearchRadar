@@ -2,8 +2,21 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-15T16:50:41+00:00 (UTC) · 90 active listings
+Updated: 2026-12-16T08:06:45+00:00 (UTC) · 90 active listings
 
+
+## 🚲 Bikes (8)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-16 08:02 | [Zwift Ride mit Wahoo KICKR CORE Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-smart-trainer/3600274236-257-8097) | 999 € | 71083 Herrenberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride Smart Bike Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-trainer/3598950760-230-7126) | 840 € ▼ (was 850 €) | 86877 Walkertshofen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.099 € | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 13:23 | [Zwift Ride Zwift bike mit Wahoo kickr core](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-zwift-bike-mit-wahoo-kickr-core/3597900197-230-8872) | 950 € | 73278 Schlierbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
+| 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 
 ## 📱 Tablets (5)
 
@@ -13,9 +26,9 @@ Updated: 2026-12-15T16:50:41+00:00 (UTC) · 90 active listings
 | 2026-12-08 16:40 | [Samsung Galaxy Tab S7 (11 Zoll, 128 GB, Wi-Fi) + S Pen & Hülle](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-11-zoll-128-gb-wi-fi-s-pen-huelle/3593993517-285-20281) | 250 € | 73566 Bartholomä | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 210 € ▼ (was 230 €) | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 200 € ▼ (was 230 €) | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 👕 Clothing (53)
+## 👕 Clothing (52)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -62,27 +75,15 @@ Updated: 2026-12-15T16:50:41+00:00 (UTC) · 90 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Herren Adidas -Terrex - Jacke](https://www.kleinanzeigen.de/s-anzeige/herren-adidas-terrex-jacke/3565873031-160-6542) | 60 € | 84079 Bruckberg bei Landshut | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS TERREX Terrex Xperior Climawarm+ Down M Daunenjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-terrex-xperior-climawarm-down-m-daunenjacke/3566140464-160-7257) | 119 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 60 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex XPL 2.5L Anorak / Windbraker](https://www.kleinanzeigen.de/s-anzeige/terrex-xpl-2-5l-anorak-windbraker/3567481893-160-9357) | 38 € | 79199 Kirchzarten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 3 older matches on the web overview._
-
-## 🚲 Bikes (7)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-14 22:31 | [Zwift Ride Smart Bike Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-trainer/3598950760-230-7126) | 840 € ▼ (was 850 €) | 86877 Walkertshofen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.099 € | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 13:23 | [Zwift Ride Zwift bike mit Wahoo kickr core](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-zwift-bike-mit-wahoo-kickr-core/3597900197-230-8872) | 950 € | 73278 Schlierbach | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 695 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
-| 2026-11-15 07:40 | [Garmin Rally RS210](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210/3567888226-217-5126) | 599 € | 55218 Ingelheim am Rhein | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+_… 2 older matches on the web overview._
 
 ## 🚗 Cars (25)
 
