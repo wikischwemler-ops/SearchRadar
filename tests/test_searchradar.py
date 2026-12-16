@@ -179,7 +179,7 @@ def test_site_build(tmp_path):
     assert "27.900 € ▼ (was 29.900 €)" in md and "(https://www.kleinanzeigen.de/s-anzeige/" in md
 
 
-# ---- real HTML samples (Nov 2026) and the Golf 7 search ----------------------------------
+# ---- real HTML samples (Nov 2026) and the car search ----------------------------------
 
 FIX = os.path.join(os.path.dirname(__file__), "fixtures")
 
@@ -208,23 +208,18 @@ def test_mobile_de_current_layout():
     assert sportsvan.title.startswith("Volkswagen Golf Sportsvan")   # "Gesponsert" badge stripped
 
 
-def test_golf7_search_criteria():
+def test_caddy_search_criteria():
     topics = {t.file: t for t in load_topics(os.path.join(ROOT, "searches"))}
     f = topics["cars"].searches[0].filters
-    assert "Gesuch" in f["must_not_contain"] and "Variant" in f["must_not_contain"]   # lists merged
-    golf, facelift, wanted = kleinanzeigen.parse(_fixture("kleinanzeigen.html"))
-    sportsvan, golf_mobile = mobile_de.parse(_fixture("mobile_de.html"))
-
-    def ok(l):
-        return filters.check_basic(l, f)[0] and not filters.missing_title_keywords(l.title, f)
-
-    assert ok(golf) and ok(facelift) and ok(golf_mobile)           # "Unfallfrei" must not reject
-    assert not ok(wanted) and not ok(sportsvan)
-    for title in ["VW Golf 6 1.4", "Golf VI Comfortline", "Golf 8 Life", "Golf VIII", "VW Golf 4", "Golf Variant 1.0"]:
-        assert filters.excluded_by(title, f), title
-    for title in ["Golf VII Highline", "Golf 7.5 TSI", "VW Golf 7 1.0 TSI", "Golf 1.2 TSI BlueMotion"]:
+    assert "Gesuch" in f["must_not_contain"] and "Bastler" in f["must_not_contain"]   # lists merged
+    assert f["title_must_contain"] == ["Caddy"]
+    wanted = kleinanzeigen.parse(_fixture("kleinanzeigen.html"))[2]
+    assert not filters.check_basic(wanted, f)[0]                     # wanted ad rejected
+    for title in ["VW Caddy 1.0 TSI Trendline", "Volkswagen Caddy Maxi 1.4 TSI", "Caddy 2.0 TDI Comfortline"]:
+        assert not filters.missing_title_keywords(title, f), title
         assert not filters.excluded_by(title, f), title
-    assert filters.excluded_by("Golf 7 Unfallwagen", f) and not filters.excluded_by("Golf 7 unfallfrei", f)
+    assert filters.missing_title_keywords("VW Golf 7 1.2 TSI", f)
+    assert filters.excluded_by("Caddy Unfallwagen", f) and not filters.excluded_by("Caddy unfallfrei", f)
     assert filters.excluded_by("Motor defekt", f) and not filters.excluded_by("keine Defekte", f)
 
 
