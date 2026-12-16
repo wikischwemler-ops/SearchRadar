@@ -588,6 +588,10 @@
    "t": "2026-12-16T08:02:29+00:00",
    "m": false
   },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3600900611": {
+   "t": "2026-12-16T18:55:45+00:00",
+   "m": false
+  },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
    "t": "2026-12-04T23:54:09+00:00",
    "m": false
@@ -980,6 +984,10 @@
    "t": "2026-12-16T08:02:51+00:00",
    "m": false
   },
+  "cars/BMW 1er – petrol, ≤ 10k €|kleinanzeigen:3600714004": {
+   "t": "2026-12-16T18:56:11+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
    "t": "2026-11-14T10:21:11+00:00",
    "m": false
@@ -1239,6 +1247,10 @@
   "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3597335309": {
    "t": "2026-12-13T00:03:05+00:00",
    "m": true
+  },
+  "cars/VW Golf 7 – petrol, ≤ 10k €|kleinanzeigen:3600979915": {
+   "t": "2026-12-16T18:55:53+00:00",
+   "m": false
   },
   "clothing/Adidas Terrex – men, size S|kleinanzeigen:3518797838": {
    "t": "2026-11-29T08:43:36+00:00",
@@ -2130,6 +2142,10 @@
   },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3600254078": {
    "t": "2026-12-16T08:03:20+00:00",
+   "m": false
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3600886990": {
+   "t": "2026-12-16T18:56:42+00:00",
    "m": false
   }
  },
