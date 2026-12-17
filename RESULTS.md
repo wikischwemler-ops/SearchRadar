@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-17T00:59:55+00:00 (UTC) · 85 active listings
+Updated: 2026-12-17T07:19:37+00:00 (UTC) · 84 active listings
 
 
 ## 🚲 Bikes (7)
@@ -27,7 +27,7 @@ Updated: 2026-12-17T00:59:55+00:00 (UTC) · 85 active listings
 | 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 180 € ▼ (was 230 €) | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 👕 Clothing (50)
+## 👕 Clothing (49)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -55,7 +55,6 @@ Updated: 2026-12-17T00:59:55+00:00 (UTC) · 85 active listings
 | 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 59 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-29 17:47 | [DSV Adidas Terrex GER Winterhose](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-ger-winterhose/3585950518-160-1428) | 150 € | 58540 Meinerzhagen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-26 23:49 | [adidas TERREX Xperior Light Pants - olive strata 46 S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-light-pants-olive-strata-46-s/3583230966-160-7257) | 45 € ▼ (was 50 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-23 21:18 | [Adidas Terrex Skihose Herren Gr. S,Primaloft](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-skihose-herren-gr-s-primaloft/3580776831-160-5670) | 45 € ▼ (was 55 €) | 83536 Gars am Inn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke blau](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-blau/3579726878-160-6798) | 100 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke gelb](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-gelb/3579729385-160-6798) | 100 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [Adidas Terrex Hardshellhose Neu Snowboarden Skifahren Tourengehen](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hardshellhose-neu-snowboarden-skifahren-tourengehen/3578571838-160-1015) | 80 € ▼ (was 150 €) | 59955 Winterberg | Adidas Terrex – men, size S | Kleinanzeigen |
