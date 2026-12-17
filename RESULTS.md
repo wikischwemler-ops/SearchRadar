@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-16T19:00:14+00:00 (UTC) · 88 active listings
+Updated: 2026-12-17T00:59:55+00:00 (UTC) · 85 active listings
 
 
 ## 🚲 Bikes (7)
@@ -27,7 +27,7 @@ Updated: 2026-12-16T19:00:14+00:00 (UTC) · 88 active listings
 | 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi pad 6](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6/3586307213-285-9042) | 180 € ▼ (was 230 €) | 71336 Waiblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 👕 Clothing (51)
+## 👕 Clothing (50)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -61,7 +61,6 @@ Updated: 2026-12-16T19:00:14+00:00 (UTC) · 88 active listings
 | 2026-11-21 21:07 | [Adidas Terrex Hardshellhose Neu Snowboarden Skifahren Tourengehen](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hardshellhose-neu-snowboarden-skifahren-tourengehen/3578571838-160-1015) | 80 € ▼ (was 150 €) | 59955 Winterberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [adidas Terrex Agravic Craphic Regen-Laufjacke Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-agravic-craphic-regen-laufjacke-gr-s/3578646947-160-9684) | 49 € | 10317 Lichtenberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xploric Outdoot Shorts Herren Schwarz – Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xploric-outdoot-shorts-herren-schwarz-gr-xs/3575986342-160-4032) | 35 € ▼ (was 40 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-19 13:00 | [NEU: adidas Terrex Xperior Hybrid Weste PrimaLoft Herren Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xperior-hybrid-weste-primaloft-herren-gr-xs/3576034186-160-4032) | 50 € ▼ (was 60 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-18 13:07 | [DSV adidas Terrex Regenjacke](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-regenjacke/3575106625-160-6829) | 150 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 15 € ▼ (was 25 €) | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -81,14 +80,12 @@ Updated: 2026-12-16T19:00:14+00:00 (UTC) · 88 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 1 older matches on the web overview._
-
-## 🚗 Cars (25)
+## 🚗 Cars (23)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-13 00:03 | [VW Golf VII 1.4 TSI BMT, Bj. 2016](https://www.kleinanzeigen.de/s-anzeige/vw-golf-vii-1-4-tsi-bmt-bj-2016/3597335309-216-8755) | 9.800 € | 123.000 km · 2016 · 74743 Seckach | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-12 07:42 | [Volkswagen Golf VII Lim. 1.2 TSI Trendline](https://www.autoscout24.de/angebote/6b18559e-0e9e-4462-a631-ce7ba4f70bd9) | 8.990 € | 103.000 km · 2016 · 86470 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 7.900 € ▼ (was 8.250 €) | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
@@ -104,7 +101,6 @@ _… 1 older matches on the web overview._
 | 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.600 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:06 | [Bmw 118i, Klima, Navigation, Scheckheft](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-klima-navigation-scheckheft/3578603074-216-8800) | 8.500 € ▼ (was 8.900 €) | 158.000 km · 2017 · 75015 Bretten | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-21 21:06 | [BMW 116 116i](https://www.autoscout24.de/angebote/4a5231f0-d936-4b18-b6e9-a6f373ac5e73) | 8.000 € | 128.000 km · 2016 · 74613 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |

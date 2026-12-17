@@ -988,6 +988,18 @@
    "t": "2026-12-16T18:56:11+00:00",
    "m": false
   },
+  "cars/VW Caddy – petrol, ≤ 10k €|autoscout24:0f62cbb0-0b3b-45fa-b969-f319aed21638": {
+   "t": "2026-12-17T00:55:54+00:00",
+   "m": false
+  },
+  "cars/VW Caddy – petrol, ≤ 10k €|kleinanzeigen:3381575400": {
+   "t": "2026-12-17T00:55:58+00:00",
+   "m": false
+  },
+  "cars/VW Caddy – petrol, ≤ 10k €|kleinanzeigen:3554790181": {
+   "t": "2026-12-17T00:55:58+00:00",
+   "m": false
+  },
   "cars/VW Golf 7 – petrol, ≤ 10k €|autoscout24:0145826b-9a6b-43ec-a460-c6a80234e263": {
    "t": "2026-11-14T10:21:11+00:00",
    "m": false
@@ -1648,6 +1660,10 @@
    "t": "2026-12-11T14:59:53+00:00",
    "m": false
   },
+  "clothing/Salomon wool hoodie – men, size S, black|kleinanzeigen:3601271994": {
+   "t": "2026-12-17T00:56:16+00:00",
+   "m": false
+  },
   "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3379175594": {
    "t": "2026-12-09T06:53:40+00:00",
    "m": false
@@ -2157,6 +2173,7 @@
   "bikes/Garmin Rally RS210 – new price (idealo)",
   "bikes/Zwift Ride + Wahoo KICKR CORE",
   "cars/BMW 1er – petrol, ≤ 10k €",
+  "cars/VW Caddy – petrol, ≤ 10k €",
   "cars/VW Golf 7 – petrol, ≤ 10k €",
   "clothing/Adidas Terrex – men, size S",
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black",
