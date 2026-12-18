@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-18T11:25:55+00:00 (UTC) · 81 active listings
+Updated: 2026-12-18T17:46:33+00:00 (UTC) · 81 active listings
 
 
 ## 💾 Electronics (1)
@@ -17,7 +17,7 @@ Updated: 2026-12-18T11:25:55+00:00 (UTC) · 81 active listings
 |---|---|---:|---|---|---|
 | 2026-12-16 08:02 | [Zwift Ride mit Wahoo KICKR CORE Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-smart-trainer/3600274236-257-8097) | 999 € | 71083 Herrenberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-14 22:31 | [Zwift Ride Smart Bike Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-trainer/3598950760-230-7126) | 840 € ▼ (was 850 €) | 86877 Walkertshofen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.099 € | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.049 € ▼ (was 1.099 €) | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
