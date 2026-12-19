@@ -2,8 +2,19 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-19T17:03:52+00:00 (UTC) · 81 active listings
+Updated: 2026-12-19T20:19:06+00:00 (UTC) · 80 active listings
 
+
+## 🚲 Bikes (6)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-19 20:14 | [Garmin Rally RS210 powermeter / Wattmess-Pedale](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-wattmess-pedale/3603475327-217-1945) | 480 € | 44789 Bochum-Süd | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-12-16 08:02 | [Zwift Ride mit Wahoo KICKR CORE Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-smart-trainer/3600274236-257-8097) | 999 € | 71083 Herrenberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.049 € ▼ (was 1.099 €) | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 👕 Clothing (49)
 
@@ -65,17 +76,6 @@ Updated: 2026-12-19T17:03:52+00:00 (UTC) · 81 active listings
 |---|---|---:|---|---|---|
 | 2026-12-17 19:44 | [Samsung 970 EVO Plus 1TB NVMe M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd/3601683875-225-8441) | 120 € | 71229 Leonberg | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
-## 🚲 Bikes (6)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-16 08:02 | [Zwift Ride mit Wahoo KICKR CORE Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-smart-trainer/3600274236-257-8097) | 999 € | 71083 Herrenberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-14 22:31 | [Zwift Ride Smart Bike Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-trainer/3598950760-230-7126) | 840 € ▼ (was 850 €) | 86877 Walkertshofen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.049 € ▼ (was 1.099 €) | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
-
 ## 📱 Tablets (3)
 
 | Found | Listing | Price | Details | Search | Portal |
@@ -84,7 +84,7 @@ Updated: 2026-12-19T17:03:52+00:00 (UTC) · 81 active listings
 | 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 🚗 Cars (22)
+## 🚗 Cars (21)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -100,7 +100,6 @@ Updated: 2026-12-19T17:03:52+00:00 (UTC) · 81 active listings
 | 2026-11-25 02:23 | [BMW 118 1 Limousine 5-trg. 118 i Advantage](https://www.autoscout24.de/angebote/45937e0a-fcbf-4ffc-b986-3e0cca8e8ca9) | 9.990 € | 102.800 km · 2016 · 72581 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 9.490 € ▼ (was 9.900 €) | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-22 03:09 | [BMW 116i -](https://www.kleinanzeigen.de/s-anzeige/bmw-116i-/3561059450-216-8123) | 7.600 € ▼ (was 7.850 €) | 137.500 km · 2016 · 68723 Schwetzingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-11-21 21:07 | [BMW 118i -](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-/3578143386-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
