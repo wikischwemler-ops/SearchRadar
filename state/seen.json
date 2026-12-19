@@ -2234,7 +2234,17 @@
   }
  },
  "errors": {
-  "https://www.ebay.de/sch/i.html?_nkw=adidas+terrex+-schuhe+-schuh+-wanderschuhe+-sneaker&_sop=10&LH_PrefLoc=1": 1
+  "https://www.ebay.de/sch/i.html?_nkw=adidas+terrex+-schuhe+-schuh+-wanderschuhe+-sneaker&_sop=10&LH_PrefLoc=1": 1,
+  "https://www.kleinanzeigen.de/s-garmin-rally/k0": 1,
+  "https://www.kleinanzeigen.de/s-plochingen/zwift-ride/k0l8389r100": 1,
+  "https://www.kleinanzeigen.de/s-autos/plochingen/preis::10000/c216l8389r100+autos.ez_i:2016%2C+autos.fuel_s:benzin+autos.km_i:%2C160000+autos.marke_s:volkswagen+autos.model_s:caddy+autos.schaden_s:nein": 1,
+  "https://www.kleinanzeigen.de/s-kleidung-herren/adidas-terrex/k0c160+kleidung_herren.groesse_s:s": 1,
+  "https://www.kleinanzeigen.de/s-kleidung-herren/salomon-outspeed/k0c160+kleidung_herren.groesse_s:s": 1,
+  "https://www.kleinanzeigen.de/s-kleidung-herren/salomon-hoodie/k0c160+kleidung_herren.groesse_s:s": 1,
+  "https://www.kleinanzeigen.de/s-plochingen/samsung-evo-1tb/k0l8389r50": 1,
+  "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/galaxy-tab-s7/k0c285l8389r50": 1,
+  "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/galaxy-tab-s8/k0c285l8389r50": 1,
+  "https://www.kleinanzeigen.de/s-tablets-reader/plochingen/xiaomi-pad-6/k0c285l8389r50": 1
  },
  "initialized_searches": [
   "bikes/Garmin Rally RS210 power-meter pedals",
