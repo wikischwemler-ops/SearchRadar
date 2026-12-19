@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-19T06:18:31+00:00 (UTC) · 81 active listings
+Updated: 2026-12-19T12:11:35+00:00 (UTC) · 80 active listings
 
 
 ## 💾 Electronics (1)
@@ -76,21 +76,20 @@ Updated: 2026-12-19T06:18:31+00:00 (UTC) · 81 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS TERREX Terrex Xperior Climawarm+ Down M Daunenjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-terrex-xperior-climawarm-down-m-daunenjacke/3566140464-160-7257) | 119 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 55 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 50 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-## 🚗 Cars (23)
+## 🚗 Cars (22)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-12 07:42 | [Volkswagen Golf VII Lim. 1.2 TSI Trendline](https://www.autoscout24.de/angebote/6b18559e-0e9e-4462-a631-ce7ba4f70bd9) | 8.990 € | 103.000 km · 2016 · 86470 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 7.900 € ▼ (was 8.250 €) | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-09 02:35 | [Volkswagen Golf 1.4 TSI Lim. Highl. XENON NAVI PDC SHZ BT](https://www.autoscout24.de/angebote/0695ebe2-cbc6-4e61-9404-a529edac1d09) | 9.590 € ▼ (was 9.690 €) | 158.100 km · 2016 · 73061 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3589242670-216-9240) | 9.300 € | 116.300 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
