@@ -2,13 +2,15 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-20T08:08:47+00:00 (UTC) · 77 active listings
+Updated: 2026-12-20T14:34:30+00:00 (UTC) · 79 active listings
 
 
-## 🚲 Bikes (6)
+## 🚲 Bikes (8)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-20 14:30 | [ZWIFT RIDE MIT KICKR CORE 2 (Set) + Matte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-kickr-core-2-set-matte/3603814086-217-8437) | 920 € | 73760 Ostfildern | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-20 14:30 | [Zwift Ride + Wahoo KICKR CORE \| Wie neu \| Komplettset + Zubehör](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-wie-neu-komplettset-zubehoer/3604236691-230-20156) | 599 € | 71560 Sulzbach an der Murr | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-19 20:14 | [Garmin Rally RS210 powermeter / Wattmess-Pedale](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-wattmess-pedale/3603475327-217-1945) | 480 € | 44789 Bochum-Süd | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-12-16 08:02 | [Zwift Ride mit Wahoo KICKR CORE Smart Trainer](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-smart-trainer/3600274236-257-8097) | 999 € | 71083 Herrenberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.049 € ▼ (was 1.099 €) | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
