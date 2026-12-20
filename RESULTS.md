@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-20T01:58:11+00:00 (UTC) · 78 active listings
+Updated: 2026-12-20T08:08:47+00:00 (UTC) · 77 active listings
 
 
 ## 🚲 Bikes (6)
@@ -16,7 +16,7 @@ Updated: 2026-12-20T01:58:11+00:00 (UTC) · 78 active listings
 | 2026-12-11 14:59 | [Zwift Ride mit Wahoo KICKR CORE 2 inkl. Trainingsmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-wahoo-kickr-core-2-inkl-trainingsmatte/3596177275-230-9337) | 900 € | 70376 Münster | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
-## 👕 Clothing (49)
+## 👕 Clothing (48)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -34,7 +34,6 @@ Updated: 2026-12-20T01:58:11+00:00 (UTC) · 78 active listings
 | 2026-12-09 16:35 | [Adidas Terrex Utilitas Daunenjacke Gr S lila gelb](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-daunenjacke-gr-s-lila-gelb/3594776054-160-3900) | 89 € | 04435 Schkeuditz | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-09 02:35 | [Adidas Terrex Utilitas Regenjacke Lila Schwarz – Gr. S – Wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-utilitas-regenjacke-lila-schwarz-gr-s-wie-neu/3594289030-160-29) | 55 € | 28359 Horn | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-06 13:25 | [Terrex Xperior Crosscountry Ski Softshellweste 46](https://www.kleinanzeigen.de/s-anzeige/terrex-xperior-crosscountry-ski-softshellweste-46/3591639257-160-7257) | 39 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Trekkinghose blau Gr. S neuwertig](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-trekkinghose-blau-gr-s-neuwertig/3591766815-160-17132) | 30 € | 82041 Deisenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-05 17:11 | [Adidas Terrex MyShelter PrimeLoft Herbst/Winter Jacke weiß Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-myshelter-primeloft-herbst-winter-jacke-weiss-gr-s/3590825417-160-6817) | 75 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-03 11:31 | [Adidas Terrex x National Geographic Wanderhose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-national-geographic-wanderhose-neu-mit-etikett/3588330383-160-6798) | 50 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
