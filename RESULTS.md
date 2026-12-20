@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-19T23:07:21+00:00 (UTC) · 80 active listings
+Updated: 2026-12-20T01:58:11+00:00 (UTC) · 78 active listings
 
 
 ## 🚲 Bikes (6)
@@ -76,15 +76,14 @@ Updated: 2026-12-19T23:07:21+00:00 (UTC) · 80 active listings
 |---|---|---:|---|---|---|
 | 2026-12-17 19:44 | [Samsung 970 EVO Plus 1TB NVMe M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd/3601683875-225-8441) | 120 € | 71229 Leonberg | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 
-## 📱 Tablets (3)
+## 📱 Tablets (2)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-15 16:47 | [Samsung Galaxy Tab S8 128 GB \| Top Zustand \| Komplett mit Zubehör](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s8-128-gb-top-zustand-komplett-mit-zubehoer/3599798365-285-8774) | 255 € | 74366 Kirchheim am Neckar | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-08 04:23 | [Xiaomi Pad 6 Tablet 144Hz Bildschirm](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-tablet-144hz-bildschirm/3569264186-285-8228) | 200 € | 71159 Mötzingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 🚗 Cars (21)
+## 🚗 Cars (20)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -92,7 +91,6 @@ Updated: 2026-12-19T23:07:21+00:00 (UTC) · 80 active listings
 | 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 7.900 € ▼ (was 8.250 €) | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
-| 2026-12-04 07:53 | [Bmw 118i Automatik Tüv 11/28](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-automatik-tuev-11-28/3589242670-216-9240) | 9.300 € | 116.300 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-03 11:31 | [BMW 118 i Limo Advantage 1HD Navi LED Scheckheft](https://www.autoscout24.de/angebote/c510f449-346c-49f9-9ff0-ebb1f85afbb9) | 9.990 € | 99.000 km · 2017 · 74670 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-12-03 11:31 | [VOLKSWAGEN GOLF 7 ALLSTAR // AHK_TEMPOMAT_PDC_SH_](https://www.kleinanzeigen.de/s-anzeige/volkswagen-golf-7-allstar-ahk-tempomat-pdc-sh-/3586767688-216-8154) | 9.990 € | 96.500 km · 2017 · 72108 Rottenburg am Neckar | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
