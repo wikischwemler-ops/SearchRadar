@@ -384,6 +384,14 @@
    "t": "2026-12-22T11:31:03+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3605664268": {
+   "t": "2026-12-22T19:16:49+00:00",
+   "m": false
+  },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3605841197": {
+   "t": "2026-12-22T19:16:49+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -663,6 +671,10 @@
   "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3605609906": {
    "t": "2026-12-22T11:31:12+00:00",
    "m": false
+  },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3605817619": {
+   "t": "2026-12-22T19:17:03+00:00",
+   "m": true
   },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
    "t": "2026-12-04T23:54:09+00:00",
@@ -1728,6 +1740,14 @@
    "t": "2026-12-21T22:37:09+00:00",
    "m": true
   },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3605809341": {
+   "t": "2026-12-22T19:17:18+00:00",
+   "m": false
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3605930399": {
+   "t": "2026-12-22T19:17:18+00:00",
+   "m": false
+  },
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
    "t": "2026-12-11T14:59:50+00:00",
    "m": false
@@ -2080,6 +2100,10 @@
    "t": "2026-12-21T05:33:10+00:00",
    "m": false
   },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3605903395": {
+   "t": "2026-12-22T19:17:32+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -2282,6 +2306,10 @@
   },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3600886990": {
    "t": "2026-12-16T18:56:42+00:00",
+   "m": false
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3605842658": {
+   "t": "2026-12-22T19:17:39+00:00",
    "m": false
   }
  },

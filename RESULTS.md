@@ -2,8 +2,17 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-22T11:35:10+00:00 (UTC) · 76 active listings
+Updated: 2026-12-22T19:21:09+00:00 (UTC) · 75 active listings
 
+
+## 🚲 Bikes (4)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-22 19:17 | [Zwift Ride Komplettset mit Wahoo KICKR CORE, Zubehör und Extras](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-komplettset-mit-wahoo-kickr-core-zubehoer-und-extras/3605817619-230-8107) | 899 € | 68809 Neulußheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-20 14:30 | [ZWIFT RIDE MIT KICKR CORE 2 (Set) + Matte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-kickr-core-2-set-matte/3603814086-217-8437) | 920 € | 73760 Ostfildern | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 👕 Clothing (49)
 
@@ -58,16 +67,6 @@ Updated: 2026-12-22T11:35:10+00:00 (UTC) · 76 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-
-## 🚲 Bikes (5)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-20 14:30 | [ZWIFT RIDE MIT KICKR CORE 2 (Set) + Matte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-kickr-core-2-set-matte/3603814086-217-8437) | 920 € | 73760 Ostfildern | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-19 20:14 | [Garmin Rally RS210 powermeter / Wattmess-Pedale](https://www.kleinanzeigen.de/s-anzeige/garmin-rally-rs210-powermeter-wattmess-pedale/3603475327-217-1945) | 480 € | 44789 Bochum-Süd | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-12-14 22:31 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3599124865-230-9301) | 1.049 € ▼ (was 1.099 €) | 70563 Vaihingen | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 719 € ▲ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 📱 Tablets (2)
 
