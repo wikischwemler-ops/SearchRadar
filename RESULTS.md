@@ -2,19 +2,18 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-22T23:56:07+00:00 (UTC) · 75 active listings
+Updated: 2026-12-23T06:00:38+00:00 (UTC) · 71 active listings
 
 
-## 🚲 Bikes (4)
+## 🚲 Bikes (3)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-22 19:17 | [Zwift Ride Komplettset mit Wahoo KICKR CORE, Zubehör und Extras](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-komplettset-mit-wahoo-kickr-core-zubehoer-und-extras/3605817619-230-8107) | 899 € | 68809 Neulußheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-20 14:30 | [ZWIFT RIDE MIT KICKR CORE 2 (Set) + Matte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-mit-kickr-core-2-set-matte/3603814086-217-8437) | 920 € | 73760 Ostfildern | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
 | 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
-## 👕 Clothing (49)
+## 👕 Clothing (48)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -44,7 +43,6 @@ Updated: 2026-12-22T23:56:07+00:00 (UTC) · 75 active listings
 | 2026-11-29 17:47 | [DSV Adidas Terrex GER Winterhose](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-ger-winterhose/3585950518-160-1428) | 150 € | 58540 Meinerzhagen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-26 23:49 | [adidas TERREX Xperior Light Pants - olive strata 46 S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-light-pants-olive-strata-46-s/3583230966-160-7257) | 45 € ▼ (was 50 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke blau](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-blau/3579726878-160-6798) | 80 € ▼ (was 100 €) | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-22 18:33 | [NEU - Adidas Terrex Skijacke gelb](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-skijacke-gelb/3579729385-160-6798) | 100 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [Adidas Terrex Hardshellhose Neu Snowboarden Skifahren Tourengehen](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hardshellhose-neu-snowboarden-skifahren-tourengehen/3578571838-160-1015) | 80 € ▼ (was 150 €) | 59955 Winterberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-21 21:07 | [adidas Terrex Agravic Craphic Regen-Laufjacke Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-agravic-craphic-regen-laufjacke-gr-s/3578646947-160-9684) | 49 € | 10317 Lichtenberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-19 13:00 | [NEU: adidas Terrex Xploric Outdoot Shorts Herren Schwarz – Gr. XS](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-xploric-outdoot-shorts-herren-schwarz-gr-xs/3575986342-160-4032) | 35 € ▼ (was 40 €) | 09465 Sehmatal-Sehma | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -68,19 +66,17 @@ Updated: 2026-12-22T23:56:07+00:00 (UTC) · 75 active listings
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
-## 📱 Tablets (2)
+## 📱 Tablets (1)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-15 16:47 | [Samsung Galaxy Tab S8 128 GB \| Top Zustand \| Komplett mit Zubehör](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s8-128-gb-top-zustand-komplett-mit-zubehoer/3599798365-285-8774) | 255 € | 74366 Kirchheim am Neckar | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-08 04:23 | [Xiaomi Pad 6 11.0 WiFi 128GB/6GB RAM gravity-grey](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-11-0-wifi-128gb-6gb-ram-gravity-grey/3550005159-285-8648) | 180 € | 72461 Albstadt | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 🚗 Cars (20)
+## 🚗 Cars (19)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-12 07:42 | [Volkswagen Golf VII Lim. 1.2 TSI Trendline](https://www.autoscout24.de/angebote/6b18559e-0e9e-4462-a631-ce7ba4f70bd9) | 8.990 € | 103.000 km · 2016 · 86470 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-12-11 00:05 | [Wolkswagen Golf 7](https://www.kleinanzeigen.de/s-anzeige/wolkswagen-golf-7/3595631967-216-9047) | 7.900 € ▼ (was 8.250 €) | 135.000 km · 2017 · 76534 Baden-Baden | VW Golf 7 – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-10 06:51 | [BMW 118 F20](https://www.kleinanzeigen.de/s-anzeige/bmw-118-f20/3581982584-216-7315) | 9.999 € | 116.000 km · 2017 · 87700 Memmingen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-05 23:15 | [BMW 116 i Sport line](https://www.kleinanzeigen.de/s-anzeige/bmw-116-i-sport-line/3591332768-216-9240) | 7.990 € ▲ (was 6.990 €) | 151.780 km · 2016 · 74076 Heilbronn | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-12-04 07:53 | [Volkswagen Golf 1.0 TSI Trendline VOLLSHEFT/NAVI/KLIMA/BT](https://www.autoscout24.de/angebote/ce8568cf-a00b-414f-a948-14a33c449c58) | 9.950 € | 120.990 km · 2018 · 68526 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
