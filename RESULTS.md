@@ -2,22 +2,17 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-23T06:00:38+00:00 (UTC) · 71 active listings
+Updated: 2026-12-23T13:46:45+00:00 (UTC) · 74 active listings
 
 
-## 🚲 Bikes (3)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-22 19:17 | [Zwift Ride Komplettset mit Wahoo KICKR CORE, Zubehör und Extras](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-komplettset-mit-wahoo-kickr-core-zubehoer-und-extras/3605817619-230-8107) | 899 € | 68809 Neulußheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
-
-## 👕 Clothing (48)
+## 👕 Clothing (51)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-21 22:37 | [Adidas Terrex Outdoorjacke schwarz Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-schwarz-groesse-s/3605145093-160-4595) | 65 € | 36103 Flieden | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-23 13:42 | [Adidas Terrex Baselayer Langarmshirt blau NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-baselayer-langarmshirt-blau-neu/3606211838-160-6829) | 35 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-23 13:42 | [Adidas Terrex DSV Baselayer Langarmshirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-dsv-baselayer-langarmshirt/3606214223-160-6829) | 40 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-23 13:42 | [Adidas Terrex Fleecejacke DSV Wendejacke blau](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-dsv-wendejacke-blau/3606217874-160-6829) | 60 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-21 22:37 | [Adidas Terrex Outdoorjacke schwarz Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-schwarz-groesse-s/3605145093-160-4595) | 55 € ▼ (was 65 €) | 36103 Flieden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-19 17:00 | [Adidas Regenjacke Terrex Xperior Hybrid Rain.Rdy HN2912 wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-regenjacke-terrex-xperior-hybrid-rain-rdy-hn2912-wie-neu/3603442254-160-16373) | 119 € ▼ (was 129 €) | 80809 Schwabing-West | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-15 16:46 | [Adidas Terrex S Größe unisex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-s-groesse-unisex-jacke/3600087178-160-6814) | 100 € | 90478 Südstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 22:32 | [ultraleichtes ADIDAS TERREX singlet / tank Mesh hell Blau S *TOP*](https://www.kleinanzeigen.de/s-anzeige/ultraleichtes-adidas-terrex-singlet-tank-mesh-hell-blau-s-top-/3598908909-160-6807) | 20 € | 90762 Fürth | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -64,7 +59,16 @@ Updated: 2026-12-23T06:00:38+00:00 (UTC) · 71 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hoody neu Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoody-neu-gr-s/3569660553-160-1758) | 18 € ▼ (was 30 €) | 46286 Dorsten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+
+_… 1 older matches on the web overview._
+
+## 🚲 Bikes (3)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-22 19:17 | [Zwift Ride Komplettset mit Wahoo KICKR CORE, Zubehör und Extras](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-komplettset-mit-wahoo-kickr-core-zubehoer-und-extras/3605817619-230-8107) | 899 € | 68809 Neulußheim | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 📱 Tablets (1)
 
