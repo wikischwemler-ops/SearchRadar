@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-24T00:22:16+00:00 (UTC) · 72 active listings
+Updated: 2026-12-24T07:28:36+00:00 (UTC) · 71 active listings
 
 
 ## 👕 Clothing (50)
@@ -59,12 +59,6 @@ Updated: 2026-12-24T00:22:16+00:00 (UTC) · 72 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-
-## 📱 Tablets (1)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-15 16:47 | [Samsung Galaxy Tab S8 128 GB \| Top Zustand \| Komplett mit Zubehör](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s8-128-gb-top-zustand-komplett-mit-zubehoer/3599798365-285-8774) | 255 € | 74366 Kirchheim am Neckar | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
 ## 🚲 Bikes (2)
 
