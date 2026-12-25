@@ -2,8 +2,16 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-25T09:02:11+00:00 (UTC) · 71 active listings
+Updated: 2026-12-25T16:37:19+00:00 (UTC) · 72 active listings
 
+
+## 🚲 Bikes (3)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-25 16:33 | [Zwift Ride Smart Bike mit Wahoo Kickr Core](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-smart-bike-mit-wahoo-kickr-core/3607363512-230-5219) | 725 € | 76829 Landau in der Pfalz | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 👕 Clothing (50)
 
@@ -59,13 +67,6 @@ Updated: 2026-12-25T09:02:11+00:00 (UTC) · 71 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
-
-## 🚲 Bikes (2)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 🚗 Cars (19)
 
