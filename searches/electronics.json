@@ -1,5 +1,5 @@
 {
-  "_help": "PC parts, used, on Kleinanzeigen. Telegram topic 'Technik' is created by the bot (telegram_thread_id: auto).",
+  "_help": "PC parts and gadgets, used, on Kleinanzeigen. Telegram topic 'Technik' is created by the bot (telegram_thread_id: auto).",
   "topic": "Electronics",
   "emoji": "💾",
   "telegram_thread_id": "auto",
@@ -43,6 +43,53 @@
           "re:(?<!\\d)(250|256|500|512)\\s*gb",
           "HDD"
         ]
+      }
+    },
+    {
+      "name": "Shokz OpenSwim Pro – red/orange (used)",
+      "_help": "Nationwide (shipped). Three queries because sellers write it differently: 'openswim', 'shokz swim' and the newest 'shokz' ads. Only the Pro model (S710/S711) in red/orange; grey is skipped. eBay: Buy It Now only (LH_BIN=1), items in Germany.",
+      "urls": [
+        "https://www.kleinanzeigen.de/s-openswim/k0",
+        "https://www.kleinanzeigen.de/s-shokz-swim/k0",
+        "https://www.kleinanzeigen.de/s-shokz/k0",
+        "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1"
+      ],
+      "filters": {
+        "min_price": 30,
+        "max_price": 150,
+        "title_must_contain": [
+          "re:shokz|open\\s*swim|aftershokz"
+        ],
+        "must_contain": [
+          [
+            "re:(?<!\\w)pro(?!\\w)",
+            "re:(?<!\\w)s71\\d"
+          ],
+          [
+            "re:(?<!\\w)(rot|rote[snm]?|red|orange)(?!\\w)"
+          ]
+        ],
+        "must_not_contain": [
+          "re:(?<!\\w)open\\s*(run|move|fit|comm|dots|meet)",
+          "OpenRun",
+          "OpenMove",
+          "OpenFit",
+          "OpenComm"
+        ]
+      }
+    },
+    {
+      "name": "Shokz OpenSwim Pro Red – new price (idealo)",
+      "_help": "Tracks idealo's lowest new price for the red OpenSwim Pro: reported once, then every price drop.",
+      "urls": [
+        "https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html"
+      ],
+      "filters": {
+        "max_price": 400,
+        "title_must_contain": [
+          "re:open\\s*swim\\s*pro"
+        ],
+        "check_details": false
       }
     }
   ]
