@@ -47,12 +47,11 @@
     },
     {
       "name": "Shokz OpenSwim Pro – red/orange (used)",
-      "_help": "Nationwide (shipped). Three queries because sellers write it differently: 'openswim', 'shokz swim' and the newest 'shokz' ads. Only the Pro model (S710/S711) in red/orange; grey is skipped. eBay: Buy It Now only (LH_BIN=1), items in Germany.",
+      "_help": "Nationwide (shipped). Three queries because sellers write it differently: 'openswim', 'shokz swim' and the newest 'shokz' ads. Only the Pro model (S710/S711) in red/orange; grey is skipped. eBay.de would be https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1 but eBay answers GitHub runners with HTTP 403.",
       "urls": [
         "https://www.kleinanzeigen.de/s-openswim/k0",
         "https://www.kleinanzeigen.de/s-shokz-swim/k0",
-        "https://www.kleinanzeigen.de/s-shokz/k0",
-        "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1"
+        "https://www.kleinanzeigen.de/s-shokz/k0"
       ],
       "filters": {
         "min_price": 30,
