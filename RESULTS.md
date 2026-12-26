@@ -2,14 +2,15 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-26T09:56:09+00:00 (UTC) · 70 active listings
+Updated: 2026-12-26T16:23:51+00:00 (UTC) · 70 active listings
 
 
 ## 👕 Clothing (50)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-23 13:42 | [Adidas Terrex Baselayer Langarmshirt blau NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-baselayer-langarmshirt-blau-neu/3606211838-160-6829) | 35 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-26 16:20 | [Adidas Terrex Jacke S Gore Tex Regenjacke Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-jacke-s-gore-tex-regenjacke-herren/3607793610-160-7701) | 35 € | 97082 Würzburg | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-23 13:42 | [Adidas Terrex Baselayer Langarmshirt blau NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-baselayer-langarmshirt-blau-neu/3606211838-160-6829) | 65 € ▲ (was 35 €) | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-23 13:42 | [Adidas Terrex DSV Baselayer Langarmshirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-dsv-baselayer-langarmshirt/3606214223-160-6829) | 40 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-23 13:42 | [Adidas Terrex Fleecejacke DSV Wendejacke blau](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-dsv-wendejacke-blau/3606217874-160-6829) | 60 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-21 22:37 | [Adidas Terrex Outdoorjacke schwarz Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-schwarz-groesse-s/3605145093-160-4595) | 55 € ▼ (was 65 €) | 36103 Flieden | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -56,7 +57,6 @@ Updated: 2026-12-26T09:56:09+00:00 (UTC) · 70 active listings
 | 2026-11-14 08:05 | [ADIDAS TERREX Terrex Xperior Climawarm+ Down M Daunenjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-terrex-xperior-climawarm-down-m-daunenjacke/3566140464-160-7257) | 119 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Terrex Multi Light Daunenjacke S Herren neuwertig Adidas Outdoor](https://www.kleinanzeigen.de/s-anzeige/terrex-multi-light-daunenjacke-s-herren-neuwertig-adidas-outdoor/3566646467-160-7482) | 45 € ▼ (was 75 €) | 94032 Passau | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Isolationsjacke Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/isolationsjacke-adidas-terrex/3568996312-160-7939) | 35 € | 14513 Teltow | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hybrid Primaloft Isolationsweste Laufweste Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-primaloft-isolationsweste-laufweste-gr-s/3569276468-160-4296) | 49 € | 60311 Innenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [ADIDAS Terrex Techrock Stretch PRIMALOFT Weste S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-stretch-primaloft-weste-s/3569891819-160-7257) | 55 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex My Shelter GoreTex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-my-shelter-goretex-jacke/3570253418-160-5538) | 100 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 
