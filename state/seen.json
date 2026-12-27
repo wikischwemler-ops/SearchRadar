@@ -2408,6 +2408,10 @@
    "t": "2026-12-27T19:43:40+00:00",
    "m": false
   },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3609080350": {
+   "t": "2026-12-27T23:49:42+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -2635,8 +2639,7 @@
  },
  "errors": {
   "https://www.ebay.de/sch/i.html?_nkw=adidas+terrex+-schuhe+-schuh+-wanderschuhe+-sneaker&_sop=10&LH_PrefLoc=1": 1,
-  "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1": 1,
-  "https://www.kleinanzeigen.de/s-shokz-swim/k0": 1
+  "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1": 1
  },
  "initialized_searches": [
   "bikes/Garmin Rally RS210 power-meter pedals",
