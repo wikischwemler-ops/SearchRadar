@@ -440,6 +440,10 @@
    "t": "2026-12-27T14:30:25+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3609040350": {
+   "t": "2026-12-27T19:42:46+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -2388,6 +2392,22 @@
    "t": "2026-12-27T14:31:32+00:00",
    "m": false
   },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3608785323": {
+   "t": "2026-12-27T19:43:40+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3608788937": {
+   "t": "2026-12-27T19:43:40+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3608918706": {
+   "t": "2026-12-27T19:43:40+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3608955855": {
+   "t": "2026-12-27T19:43:40+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -2607,11 +2627,16 @@
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3608055275": {
    "t": "2026-12-26T20:51:52+00:00",
    "m": false
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3609039866": {
+   "t": "2026-12-27T19:43:56+00:00",
+   "m": false
   }
  },
  "errors": {
   "https://www.ebay.de/sch/i.html?_nkw=adidas+terrex+-schuhe+-schuh+-wanderschuhe+-sneaker&_sop=10&LH_PrefLoc=1": 1,
-  "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1": 1
+  "https://www.ebay.de/sch/i.html?_nkw=shokz+openswim+pro&LH_BIN=1&_sop=10&LH_PrefLoc=1": 1,
+  "https://www.kleinanzeigen.de/s-shokz-swim/k0": 1
  },
  "initialized_searches": [
   "bikes/Garmin Rally RS210 power-meter pedals",

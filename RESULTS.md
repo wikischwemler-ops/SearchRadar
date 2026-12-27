@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-27T14:35:25+00:00 (UTC) · 77 active listings
+Updated: 2026-12-27T19:47:17+00:00 (UTC) · 77 active listings
 
 
 ## 💾 Electronics (2)
@@ -19,7 +19,7 @@ Updated: 2026-12-27T14:35:25+00:00 (UTC) · 77 active listings
 | 2026-12-27 14:30 | [Adidas Terrex Herren Daunenjacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-daunenjacke-schwarz/3608334128-160-6278) | 40 € | 91301 Forchheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Shirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-shirt/3608433135-160-17508) | 20 € | 79194 Gundelfingen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Daunenjacke in Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-in-groesse-s/3608532528-160-5900) | 99 € | 83737 Irschenberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-27 14:30 | [ADIDAS TERREX Xperior Climawarm+ Down M Daunenjacke 700cuin 46](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-climawarm-down-m-daunenjacke-700cuin-46/3608552313-160-7257) | 112 € | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-27 14:30 | [ADIDAS TERREX Xperior Climawarm+ Down M Daunenjacke 700cuin 46](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-climawarm-down-m-daunenjacke-700cuin-46/3608552313-160-7257) | 105 € ▼ (was 112 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-26 16:57 | [Adidas Terrex Weste *Neu*](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-weste-neu-/3608026663-160-6634) | 45 € | 84571 Reischach | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-26 16:20 | [Adidas Terrex Jacke S Gore Tex Regenjacke Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-jacke-s-gore-tex-regenjacke-herren/3607793610-160-7701) | 35 € | 97082 Würzburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-23 13:42 | [Adidas Terrex Baselayer Langarmshirt blau NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-baselayer-langarmshirt-blau-neu/3606211838-160-6829) | 65 € ▲ (was 35 €) | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
