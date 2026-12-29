@@ -2,26 +2,14 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-28T17:48:14+00:00 (UTC) · 78 active listings
+Updated: 2026-12-29T01:55:11+00:00 (UTC) · 78 active listings
 
-
-## 📱 Tablets (1)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-
-## 💾 Electronics (2)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 👕 Clothing (55)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-29 01:50 | [Adidas Terrex Herren Jacke, Größe S, wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-jacke-groesse-s-wie-neu/3610090651-160-421) | 44 € | 23566 Lübeck | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Herren Daunenjacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-daunenjacke-schwarz/3608334128-160-6278) | 40 € | 91301 Forchheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Shirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-shirt/3608433135-160-17508) | 20 € | 79194 Gundelfingen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Daunenjacke in Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-in-groesse-s/3608532528-160-5900) | 99 € | 83737 Irschenberg | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -36,7 +24,6 @@ Updated: 2026-12-28T17:48:14+00:00 (UTC) · 78 active listings
 | 2026-12-15 16:46 | [Adidas Terrex S Größe unisex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-s-groesse-unisex-jacke/3600087178-160-6814) | 100 € | 90478 Südstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 22:32 | [ultraleichtes ADIDAS TERREX singlet / tank Mesh hell Blau S *TOP*](https://www.kleinanzeigen.de/s-anzeige/ultraleichtes-adidas-terrex-singlet-tank-mesh-hell-blau-s-top-/3598908909-160-6807) | 20 € | 90762 Fürth | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 22:31 | [adidas Terrex Xploric Rain.Rdy Regenjacke Herren S wasserdicht](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xploric-rain-rdy-regenjacke-herren-s-wasserdicht/3599184567-160-3162) | 85 € | 30171 Südstadt-Bult | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-14 05:02 | [Adidas Terrex Insulation Jacke Climawarm](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-insulation-jacke-climawarm/3598879559-160-2229) | 50 € | 39108 Magdeburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Adidas Terrex Daunenjacke Jungs/Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-jungs-herren/3598079689-160-9428) | 45 € ▼ (was 50 €) | 20255 Hamburg Eimsbüttel (Stadtteil) | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 13:23 | [Outdoorjacke Adidas Terrex, Gr.S in oliv/schwarz, wasserabweisend](https://www.kleinanzeigen.de/s-anzeige/outdoorjacke-adidas-terrex-gr-s-in-oliv-schwarz-wasserabweisend/3598098155-160-7658) | 30 € | 93049 Regensburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-13 00:03 | [Funktionsjacke Terrex Xperior Varilite Hybrid PrimaLoft](https://www.kleinanzeigen.de/s-anzeige/funktionsjacke-terrex-xperior-varilite-hybrid-primaloft/3596913424-160-7257) | 45 € ▼ (was 55 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -74,6 +61,19 @@ Updated: 2026-12-28T17:48:14+00:00 (UTC) · 78 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
 _… 5 older matches on the web overview._
+
+## 📱 Tablets (1)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+
+## 💾 Electronics (2)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 🚲 Bikes (2)
 
