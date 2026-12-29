@@ -744,6 +744,10 @@
    "t": "2026-12-25T16:33:11+00:00",
    "m": true
   },
+  "bikes/Zwift Ride + Wahoo KICKR CORE|kleinanzeigen:3610355545": {
+   "t": "2026-12-29T17:57:43+00:00",
+   "m": true
+  },
   "cars/BMW 1er – petrol, ≤ 10k €|autoscout24:1fe4e673-046c-417e-9776-ec70cbe22b23": {
    "t": "2026-12-04T23:54:09+00:00",
    "m": false
@@ -1860,6 +1864,10 @@
    "t": "2026-12-29T01:50:58+00:00",
    "m": true
   },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3610412563": {
+   "t": "2026-12-29T17:57:59+00:00",
+   "m": true
+  },
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
    "t": "2026-12-11T14:59:50+00:00",
    "m": false
@@ -2504,6 +2512,34 @@
    "t": "2026-12-29T09:30:39+00:00",
    "m": false
   },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610269218": {
+   "t": "2026-12-29T17:58:37+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610337293": {
+   "t": "2026-12-29T17:58:31+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610409941": {
+   "t": "2026-12-29T17:58:27+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610429401": {
+   "t": "2026-12-29T17:58:27+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610479490": {
+   "t": "2026-12-29T17:58:27+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610563388": {
+   "t": "2026-12-29T17:58:27+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3610744790": {
+   "t": "2026-12-29T17:58:27+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -2736,6 +2772,10 @@
    "t": "2026-12-28T17:44:57+00:00",
    "m": true
   },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3610041241": {
+   "t": "2026-12-29T17:58:46+00:00",
+   "m": true
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3610201126": {
    "t": "2026-12-29T09:31:01+00:00",
    "m": true
@@ -2743,6 +2783,10 @@
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3610209100": {
    "t": "2026-12-29T09:30:59+00:00",
    "m": true
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3610229481": {
+   "t": "2026-12-29T17:58:57+00:00",
+   "m": false
   }
  },
  "errors": {
