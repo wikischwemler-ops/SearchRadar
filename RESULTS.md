@@ -2,8 +2,16 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-29T01:55:11+00:00 (UTC) · 78 active listings
+Updated: 2026-12-29T09:34:27+00:00 (UTC) · 80 active listings
 
+
+## 📱 Tablets (3)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Mist Blue – 144 Hz – Neuwertig OVP](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-mist-blue-144-hz-neuwertig-ovp/3610201126-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Grau/Schwarz – 144 Hz –Top Zustand](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-grau-schwarz-144-hz-top-zustand/3610209100-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
 ## 👕 Clothing (55)
 
@@ -61,12 +69,6 @@ Updated: 2026-12-29T01:55:11+00:00 (UTC) · 78 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
 _… 5 older matches on the web overview._
-
-## 📱 Tablets (1)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
 ## 💾 Electronics (2)
 
