@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-29T18:02:20+00:00 (UTC) · 82 active listings
+Updated: 2026-12-29T23:37:17+00:00 (UTC) · 80 active listings
 
 
 ## 📱 Tablets (4)
@@ -14,7 +14,7 @@ Updated: 2026-12-29T18:02:20+00:00 (UTC) · 82 active listings
 | 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Grau/Schwarz – 144 Hz –Top Zustand](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-grau-schwarz-144-hz-top-zustand/3610209100-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 👕 Clothing (55)
+## 👕 Clothing (53)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -47,7 +47,6 @@ Updated: 2026-12-29T18:02:20+00:00 (UTC) · 82 active listings
 | 2026-12-05 17:11 | [Adidas Terrex MyShelter PrimeLoft Herbst/Winter Jacke weiß Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-myshelter-primeloft-herbst-winter-jacke-weiss-gr-s/3590825417-160-6817) | 75 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-03 11:31 | [Adidas Terrex x National Geographic Wanderhose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-national-geographic-wanderhose-neu-mit-etikett/3588330383-160-6798) | 50 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [adidas TERREX x and wander Fleece Pullover Jacke Blaugrau Gr. S L](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-and-wander-fleece-pullover-jacke-blaugrau-gr-s-l/3587550857-160-9508) | 35 € | 22549 Hamburg Lurup | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-02 08:58 | [Neu! Adidas Terrex CLIMAWARM Herren Winterjacke Gr. S Steppjacke](https://www.kleinanzeigen.de/s-anzeige/neu-adidas-terrex-climawarm-herren-winterjacke-gr-s-steppjacke/3587557536-160-6098) | 50 € | 90599 Dietenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [Super warme Winterjacke Adidas terrex](https://www.kleinanzeigen.de/s-anzeige/super-warme-winterjacke-adidas-terrex/3587902629-160-4258) | 49 € | 04109 Leipzig, Zentrum | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 55 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-29 17:47 | [DSV Adidas Terrex GER Winterhose](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-ger-winterhose/3585950518-160-1428) | 150 € | 58540 Meinerzhagen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -68,8 +67,9 @@ Updated: 2026-12-29T18:02:20+00:00 (UTC) · 82 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [ADIDAS TERREX Terrex Xperior Climawarm+ Down M Daunenjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-terrex-xperior-climawarm-down-m-daunenjacke/3566140464-160-7257) | 109 € ▼ (was 119 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 5 older matches on the web overview._
+_… 3 older matches on the web overview._
 
 ## 🚲 Bikes (3)
 
