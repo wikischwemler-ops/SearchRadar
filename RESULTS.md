@@ -2,15 +2,14 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-29T23:37:17+00:00 (UTC) · 80 active listings
+Updated: 2026-12-30T06:19:30+00:00 (UTC) · 78 active listings
 
 
-## 📱 Tablets (4)
+## 📱 Tablets (3)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-29 17:58 | [Samsung Galaxy Tab S7 Wifi 128GB blau mit 2 S-Pens](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-wifi-128gb-blau-mit-2-s-pens/3610041241-285-8784) | 220 € | 71032 Böblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Mist Blue – 144 Hz – Neuwertig OVP](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-mist-blue-144-hz-neuwertig-ovp/3610201126-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Grau/Schwarz – 144 Hz –Top Zustand](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-grau-schwarz-144-hz-top-zustand/3610209100-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
@@ -86,7 +85,7 @@ _… 3 older matches on the web overview._
 | 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
 | 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
-## 🚗 Cars (18)
+## 🚗 Cars (17)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -101,7 +100,6 @@ _… 3 older matches on the web overview._
 | 2026-11-23 21:18 | [BMW 118 I Advantage*LED*Tempomat*Navi*PDC*](https://www.kleinanzeigen.de/s-anzeige/bmw-118-i-advantage-led-tempomat-navi-pdc-/3580413321-216-7119) | 8.900 € ▼ (was 9.900 €) | 139.000 km · 2018 · 86830 Schwabmünchen | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 118i Top](https://www.kleinanzeigen.de/s-anzeige/bmw-118i-top/3578242913-216-8441) | 8.500 € ▼ (was 9.800 €) | 148.519 km · 2017 · 71229 Leonberg | BMW 1er – petrol, ≤ 10k € | Kleinanzeigen |
 | 2026-11-21 21:06 | [BMW 116 BMW 116 Problemlos](https://www.autoscout24.de/angebote/83b9068f-bf74-4529-8b7a-cc0a507fd373) | 6.599 € | 158.000 km · 2016 · 73630 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-21 21:06 | [BMW 118 118 i Advantage](https://www.autoscout24.de/angebote/cfb07cd9-645d-432f-ba8d-47a6d8c7762f) | 8.300 € ▼ (was 8.999 €) | 146.000 km · 2016 · 76703 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-21 21:06 | [BMW 116 116i](https://www.autoscout24.de/angebote/4a5231f0-d936-4b18-b6e9-a6f373ac5e73) | 8.000 € | 128.000 km · 2016 · 74613 | BMW 1er – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-17 03:49 | [Volkswagen Golf VII Lim. Comfortline BMT/Start-Stop](https://www.autoscout24.de/angebote/2d8fc33e-af34-4154-a55a-8334f631052b) | 9.990 € | 112.692 km · 2017 · 74336 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-14 06:31 | [Volkswagen Golf VII DSG 1.4 TSI Comfort Navi ACC RFK PDC LM](https://www.autoscout24.de/angebote/fae7cd75-3cd4-4141-970b-b8a8bacdbf3f) | 8.985 € ▼ (was 9.685 €) | 140.111 km · 2017 · 77855 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
