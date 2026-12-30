@@ -2,7 +2,7 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-30T14:25:13+00:00 (UTC) · 80 active listings
+Updated: 2026-12-30T21:23:43+00:00 (UTC) · 80 active listings
 
 
 ## 👕 Clothing (55)
@@ -23,7 +23,7 @@ Updated: 2026-12-30T14:25:13+00:00 (UTC) · 80 active listings
 | 2026-12-23 13:42 | [Adidas Terrex DSV Baselayer Langarmshirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-dsv-baselayer-langarmshirt/3606214223-160-6829) | 40 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-23 13:42 | [Adidas Terrex Fleecejacke DSV Wendejacke blau](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-dsv-wendejacke-blau/3606217874-160-6829) | 60 € | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-21 22:37 | [Adidas Terrex Outdoorjacke schwarz Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-schwarz-groesse-s/3605145093-160-4595) | 55 € ▼ (was 65 €) | 36103 Flieden | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-19 17:00 | [Adidas Regenjacke Terrex Xperior Hybrid Rain.Rdy HN2912 wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-regenjacke-terrex-xperior-hybrid-rain-rdy-hn2912-wie-neu/3603442254-160-16373) | 119 € ▼ (was 129 €) | 80809 Schwabing-West | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-19 17:00 | [Adidas Regenjacke Terrex Xperior Hybrid Rain.Rdy HN2912 wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-regenjacke-terrex-xperior-hybrid-rain-rdy-hn2912-wie-neu/3603442254-160-16373) | 114 € ▼ (was 129 €) | 80809 Schwabing-West | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-15 16:46 | [Adidas Terrex S Größe unisex Jacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-s-groesse-unisex-jacke/3600087178-160-6814) | 100 € | 90478 Südstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 22:32 | [ultraleichtes ADIDAS TERREX singlet / tank Mesh hell Blau S *TOP*](https://www.kleinanzeigen.de/s-anzeige/ultraleichtes-adidas-terrex-singlet-tank-mesh-hell-blau-s-top-/3598908909-160-6807) | 20 € | 90762 Fürth | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-14 22:31 | [adidas Terrex Xploric Rain.Rdy Regenjacke Herren S wasserdicht](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xploric-rain-rdy-regenjacke-herren-s-wasserdicht/3599184567-160-3162) | 85 € | 30171 Südstadt-Bult | Adidas Terrex – men, size S | Kleinanzeigen |
