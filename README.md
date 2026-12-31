@@ -6,7 +6,7 @@ Checks saved marketplace searches every hour and sends a Telegram message only f
 
 *Picture with invented listings.*
 
-## In short
+## Key points
 
 - Filters for price, mileage, year, required and unwanted words
 - One Telegram topic per search file, no duplicate messages
