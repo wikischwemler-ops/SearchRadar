@@ -2,21 +2,21 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-30T21:23:43+00:00 (UTC) · 80 active listings
+Updated: 2026-12-31T02:43:21+00:00 (UTC) · 78 active listings
 
 
 ## 👕 Clothing (55)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-30 14:21 | [Adidas Terrex Hoodie Pullover Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoodie-pullover-groesse-s/3611284672-160-8553) | 20 € | 88471 Laupheim | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-30 14:21 | [Adidas Terrex Hoodie Pullover Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoodie-pullover-groesse-s/3611284672-160-8553) | 15 € ▼ (was 20 €) | 88471 Laupheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Fleece Pullover S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleece-pullover-s/3611373609-160-17092) | 40 € | 82041 Oberhaching | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-29 17:57 | [Adidas Terrex Sweatshirt Zipper](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-sweatshirt-zipper/3610412563-160-3164) | 15 € | 30177 Vahrenwald-List | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-29 01:50 | [Adidas Terrex Herren Jacke, Größe S, wie neu](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-jacke-groesse-s-wie-neu/3610090651-160-421) | 44 € | 23566 Lübeck | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Herren Daunenjacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-daunenjacke-schwarz/3608334128-160-6278) | 40 € | 91301 Forchheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Shirt](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-shirt/3608433135-160-17508) | 20 € | 79194 Gundelfingen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-27 14:30 | [Adidas Terrex Daunenjacke in Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-daunenjacke-in-groesse-s/3608532528-160-5900) | 99 € | 83737 Irschenberg | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-27 14:30 | [ADIDAS TERREX Xperior Climawarm+ Down M Daunenjacke 700cuin 46](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-climawarm-down-m-daunenjacke-700cuin-46/3608552313-160-7257) | 105 € ▼ (was 112 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-12-27 14:30 | [ADIDAS TERREX Xperior Climawarm+ Down M Daunenjacke 700cuin 46](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-climawarm-down-m-daunenjacke-700cuin-46/3608552313-160-7257) | 98 € ▼ (was 112 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-26 16:57 | [Adidas Terrex Weste *Neu*](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-weste-neu-/3608026663-160-6634) | 45 € | 84571 Reischach | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-26 16:20 | [Adidas Terrex Jacke S Gore Tex Regenjacke Herren](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-jacke-s-gore-tex-regenjacke-herren/3607793610-160-7701) | 30 € ▼ (was 35 €) | 97082 Würzburg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-23 13:42 | [Adidas Terrex Baselayer Langarmshirt blau NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-baselayer-langarmshirt-blau-neu/3606211838-160-6829) | 65 € ▲ (was 35 €) | 90427 Nordstadt | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -62,28 +62,26 @@ Updated: 2026-12-30T21:23:43+00:00 (UTC) · 80 active listings
 
 _… 5 older matches on the web overview._
 
-## 📱 Tablets (3)
+## 📱 Tablets (2)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-29 17:58 | [Samsung Galaxy Tab S7 Wifi 128GB blau mit 2 S-Pens](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-wifi-128gb-blau-mit-2-s-pens/3610041241-285-8784) | 219 € ▼ (was 220 €) | 71032 Böblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-| 2026-12-29 09:30 | [Xiaomi Pad 6 – 6 GB / 128 GB – Grau/Schwarz – 144 Hz –Top Zustand](https://www.kleinanzeigen.de/s-anzeige/xiaomi-pad-6-6-gb-128-gb-grau-schwarz-144-hz-top-zustand/3610209100-285-8789) | 179 € | 71101 Schönaich | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
+| 2026-12-29 17:58 | [Samsung Galaxy Tab S7 Wifi 128GB blau mit 2 S-Pens](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-wifi-128gb-blau-mit-2-s-pens/3610041241-285-8784) | 218 € ▼ (was 220 €) | 71032 Böblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-
-## 🚲 Bikes (3)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-29 17:57 | [Zwift Ride + Wahoo KICKR CORE 2 \| Neuwertig inkl. OVP](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-wahoo-kickr-core-2-neuwertig-inkl-ovp/3610355545-230-8102) | 629 € | 72218 Wildberg | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 💾 Electronics (2)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 194 € ▲ (was 180 €) |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+
+## 🚲 Bikes (2)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 🚗 Cars (17)
 
