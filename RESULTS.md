@@ -2,10 +2,10 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-31T02:43:21+00:00 (UTC) · 78 active listings
+Updated: 2026-12-31T10:51:49+00:00 (UTC) · 77 active listings
 
 
-## 👕 Clothing (55)
+## 👕 Clothing (54)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -38,7 +38,6 @@ Updated: 2026-12-31T02:43:21+00:00 (UTC) · 78 active listings
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Trekkinghose blau Gr. S neuwertig](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-trekkinghose-blau-gr-s-neuwertig/3591766815-160-17132) | 28 € ▼ (was 30 €) | 82041 Deisenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-05 17:11 | [Adidas Terrex MyShelter PrimeLoft Herbst/Winter Jacke weiß Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-myshelter-primeloft-herbst-winter-jacke-weiss-gr-s/3590825417-160-6817) | 75 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-03 11:31 | [Adidas Terrex x National Geographic Wanderhose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-national-geographic-wanderhose-neu-mit-etikett/3588330383-160-6798) | 50 € | 91056 Erlangen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [adidas TERREX x and wander Fleece Pullover Jacke Blaugrau Gr. S L](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-and-wander-fleece-pullover-jacke-blaugrau-gr-s-l/3587550857-160-9508) | 35 € | 22549 Hamburg Lurup | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [Super warme Winterjacke Adidas terrex](https://www.kleinanzeigen.de/s-anzeige/super-warme-winterjacke-adidas-terrex/3587902629-160-4258) | 49 € | 04109 Leipzig, Zentrum | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 55 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -59,8 +58,9 @@ Updated: 2026-12-31T02:43:21+00:00 (UTC) · 78 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 5 older matches on the web overview._
+_… 4 older matches on the web overview._
 
 ## 📱 Tablets (2)
 
@@ -74,7 +74,7 @@ _… 5 older matches on the web overview._
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
 | 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 194 € ▲ (was 180 €) |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 🚲 Bikes (2)
 
