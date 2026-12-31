@@ -189,7 +189,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .charthead { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); margin-bottom: 2px; }
   .empty { text-align: center; padding: 60px 16px; color: var(--muted); }
   .empty img { width: 90px; opacity: .8; }
-  footer { margin-top: -12px; color: var(--muted); font-size: 12px; text-align: center; padding: 0 0 28px; }
+  footer { margin-top: 8px; color: var(--muted); font-size: 12px; text-align: center; padding: 0 0 28px; }
   @media (max-width: 520px) {
     .brand .upd { font-size: 11.5px; }
     .grid { grid-template-columns: 1fr; }
