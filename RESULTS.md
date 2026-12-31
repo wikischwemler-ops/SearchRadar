@@ -2,13 +2,22 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-31T10:51:49+00:00 (UTC) · 77 active listings
+Updated: 2026-12-31T18:46:45+00:00 (UTC) · 78 active listings
 
 
-## 👕 Clothing (54)
+## 💾 Electronics (3)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+
+## 👕 Clothing (55)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-31 18:42 | [Skihose Adidas Terrex Skychaser GORE-TEX PRO Skitour - Größe S](https://www.kleinanzeigen.de/s-anzeige/skihose-adidas-terrex-skychaser-gore-tex-pro-skitour-groesse-s/3611997906-160-5538) | 95 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Hoodie Pullover Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoodie-pullover-groesse-s/3611284672-160-8553) | 15 € ▼ (was 20 €) | 88471 Laupheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Fleece Pullover S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleece-pullover-s/3611373609-160-17092) | 40 € | 82041 Oberhaching | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-29 17:57 | [Adidas Terrex Sweatshirt Zipper](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-sweatshirt-zipper/3610412563-160-3164) | 15 € | 30177 Vahrenwald-List | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -58,9 +67,8 @@ Updated: 2026-12-31T10:51:49+00:00 (UTC) · 77 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 4 older matches on the web overview._
+_… 5 older matches on the web overview._
 
 ## 📱 Tablets (2)
 
@@ -69,13 +77,6 @@ _… 4 older matches on the web overview._
 | 2026-12-29 17:58 | [Samsung Galaxy Tab S7 Wifi 128GB blau mit 2 S-Pens](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-wifi-128gb-blau-mit-2-s-pens/3610041241-285-8784) | 218 € ▼ (was 220 €) | 71032 Böblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 
-## 💾 Electronics (2)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
-
 ## 🚲 Bikes (2)
 
 | Found | Listing | Price | Details | Search | Portal |
@@ -83,7 +84,7 @@ _… 4 older matches on the web overview._
 | 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
 | 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
-## 🚗 Cars (17)
+## 🚗 Cars (16)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -102,5 +103,4 @@ _… 4 older matches on the web overview._
 | 2026-11-17 03:49 | [Volkswagen Golf VII Lim. Comfortline BMT/Start-Stop](https://www.autoscout24.de/angebote/2d8fc33e-af34-4154-a55a-8334f631052b) | 9.990 € | 112.692 km · 2017 · 74336 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-14 06:31 | [Volkswagen Golf VII DSG 1.4 TSI Comfort Navi ACC RFK PDC LM](https://www.autoscout24.de/angebote/fae7cd75-3cd4-4141-970b-b8a8bacdbf3f) | 8.985 € ▼ (was 9.685 €) | 140.111 km · 2017 · 77855 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-14 06:31 | [Volkswagen Golf VW Golf 7 1.0 TSI Sondermodell Sound, AHK,ACC, APP connect](https://www.autoscout24.de/angebote/32b55f75-e520-4738-a73b-c2ad147fbf35) | 9.900 € | 77.000 km · 2017 · 73095 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
-| 2026-11-14 06:31 | [Volkswagen Golf VII BMT Trendline](https://www.autoscout24.de/angebote/0b16c24e-059c-420b-ad76-231aae024506) | 8.490 € | 115.400 km · 2019 · 72622 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
 | 2026-11-12 01:31 | [Volkswagen Golf VII 1.2 TSI Lim. Comfortline BMT](https://www.autoscout24.de/angebote/25304292-7231-4438-a78d-591e9af9dbbe) | 9.990 € | 103.000 km · 2016 · 88630 | VW Golf 7 – petrol, ≤ 10k € | AutoScout24 |
