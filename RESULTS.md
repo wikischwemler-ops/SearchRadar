@@ -2,21 +2,14 @@
 
 # SearchRadar – results
 
-Updated: 2026-12-31T18:46:45+00:00 (UTC) · 78 active listings
+Updated: 2027-01-01T00:34:16+00:00 (UTC) · 78 active listings
 
-
-## 💾 Electronics (3)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 👕 Clothing (55)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2027-01-01 00:29 | [Adidas Terrex Wander- & Trekkinghose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-wander-trekkinghose-neu-mit-etikett/3612374504-160-1582) | 50 € | 42117 Elberfeld-West | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-31 18:42 | [Skihose Adidas Terrex Skychaser GORE-TEX PRO Skitour - Größe S](https://www.kleinanzeigen.de/s-anzeige/skihose-adidas-terrex-skychaser-gore-tex-pro-skitour-groesse-s/3611997906-160-5538) | 95 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Hoodie Pullover Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoodie-pullover-groesse-s/3611284672-160-8553) | 15 € ▼ (was 20 €) | 88471 Laupheim | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Fleece Pullover S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleece-pullover-s/3611373609-160-17092) | 40 € | 82041 Oberhaching | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -60,7 +53,6 @@ Updated: 2026-12-31T18:46:45+00:00 (UTC) · 78 active listings
 | 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 15 € ▼ (was 25 €) | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 21:28 | [Adidas Terrex Fleecejacke mit Kapuze und Windstopper, grau Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-mit-kapuze-und-windstopper-grau-gr-s/3571639270-160-2091) | 35 € | 40219 Hafen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 17:04 | [Adidas Terrex National Geographic Hoodie Our Future Is Nature S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-national-geographic-hoodie-our-future-is-nature-s/3558042047-160-1858) | 45 € ▼ (was 50 €) | 40723 Hilden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Xperior 2L GORE-TEX Performance Laufjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-2l-gore-tex-performance-laufjacke/3559206388-160-1686) | 110 € ▼ (was 130 €) | 53639 Königswinter | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Spitzhacke S Herrenjacke S Übergangsjacke S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-spitzhacke-s-herrenjacke-s-uebergangsjacke-s/3559860513-160-702) | 25 € | 24143 Gaarden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Outdoorjacke – Wasserdicht – Gr. S/M](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-wasserdicht-gr-s-m/3560022548-160-9333) | 25 € ▼ (was 40 €) | 70372 Bad Cannstatt | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -69,6 +61,14 @@ Updated: 2026-12-31T18:46:45+00:00 (UTC) · 78 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 
 _… 5 older matches on the web overview._
+
+## 💾 Electronics (3)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 📱 Tablets (2)
 
