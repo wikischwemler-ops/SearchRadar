@@ -2,10 +2,10 @@
 
 # SearchRadar – results
 
-Updated: 2027-01-01T00:34:16+00:00 (UTC) · 78 active listings
+Updated: 2027-01-01T08:17:18+00:00 (UTC) · 77 active listings
 
 
-## 👕 Clothing (55)
+## 👕 Clothing (54)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -53,14 +53,14 @@ Updated: 2027-01-01T00:34:16+00:00 (UTC) · 78 active listings
 | 2026-11-17 13:20 | [Neues Adidas Terrex Funktionsshirt, hellblau 36](https://www.kleinanzeigen.de/s-anzeige/neues-adidas-terrex-funktionsshirt-hellblau-36/3574176361-160-6301) | 15 € ▼ (was 25 €) | 91346 Wiesenttal | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 21:28 | [Adidas Terrex Fleecejacke mit Kapuze und Windstopper, grau Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-mit-kapuze-und-windstopper-grau-gr-s/3571639270-160-2091) | 35 € | 40219 Hafen | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Xperior 2L GORE-TEX Performance Laufjacke](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-xperior-2l-gore-tex-performance-laufjacke/3559206388-160-1686) | 110 € ▼ (was 130 €) | 53639 Königswinter | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Spitzhacke S Herrenjacke S Übergangsjacke S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-spitzhacke-s-herrenjacke-s-uebergangsjacke-s/3559860513-160-702) | 25 € | 24143 Gaarden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Outdoorjacke – Wasserdicht – Gr. S/M](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-wasserdicht-gr-s-m/3560022548-160-9333) | 25 € ▼ (was 40 €) | 70372 Bad Cannstatt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 5 older matches on the web overview._
+_… 4 older matches on the web overview._
 
 ## 💾 Electronics (3)
 
