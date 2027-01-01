@@ -2,13 +2,23 @@
 
 # SearchRadar – results
 
-Updated: 2027-01-01T08:17:18+00:00 (UTC) · 77 active listings
+Updated: 2027-01-01T16:44:45+00:00 (UTC) · 80 active listings
 
 
-## 👕 Clothing (54)
+## 💾 Electronics (4)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2027-01-01 16:40 | [Shokz OpenSwim Open Swim Pro Neu](https://www.kleinanzeigen.de/s-anzeige/shokz-openswim-open-swim-pro-neu/3612573065-172-372) | 125 € | 66424 Homburg | Shokz OpenSwim Pro – red/orange (used) | Kleinanzeigen |
+| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+
+## 👕 Clothing (55)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2027-01-01 16:40 | [Adidas TERREX Rain Jacket Regenjacke, Windbreaker Gr. S *NEU*](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-rain-jacket-regenjacke-windbreaker-gr-s-neu-/3612867970-160-4743) | 79 € | 34466 Wolfhagen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2027-01-01 00:29 | [Adidas Terrex Wander- & Trekkinghose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-wander-trekkinghose-neu-mit-etikett/3612374504-160-1582) | 50 € | 42117 Elberfeld-West | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-31 18:42 | [Skihose Adidas Terrex Skychaser GORE-TEX PRO Skitour - Größe S](https://www.kleinanzeigen.de/s-anzeige/skihose-adidas-terrex-skychaser-gore-tex-pro-skitour-groesse-s/3611997906-160-5538) | 95 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-30 14:21 | [Adidas Terrex Hoodie Pullover Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hoodie-pullover-groesse-s/3611284672-160-8553) | 15 € ▼ (was 20 €) | 88471 Laupheim | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -58,17 +68,16 @@ Updated: 2027-01-01T08:17:18+00:00 (UTC) · 77 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Herren Sport-T-Shirt – Gr. S – Blau meliert](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-herren-sport-t-shirt-gr-s-blau-meliert/3565888203-160-3127) | 10 € | 49086 Osnabrück | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 4 older matches on the web overview._
+_… 5 older matches on the web overview._
 
-## 💾 Electronics (3)
+## 🚲 Bikes (3)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
-| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
+| 2027-01-01 16:40 | [Zwift Ride inkl. Wahoo KICKR CORE 2 + Bodenschutzmatte](https://www.kleinanzeigen.de/s-anzeige/zwift-ride-inkl-wahoo-kickr-core-2-bodenschutzmatte/3612625575-217-20323) | 900 € | 70376 Bad Cannstatt | Zwift Ride + Wahoo KICKR CORE | Kleinanzeigen |
+| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
+| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 📱 Tablets (2)
 
@@ -76,13 +85,6 @@ _… 4 older matches on the web overview._
 |---|---|---:|---|---|---|
 | 2026-12-29 17:58 | [Samsung Galaxy Tab S7 Wifi 128GB blau mit 2 S-Pens](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7-wifi-128gb-blau-mit-2-s-pens/3610041241-285-8784) | 218 € ▼ (was 220 €) | 71032 Böblingen | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
 | 2026-12-28 17:44 | [Samsung Galaxy Tab S7](https://www.kleinanzeigen.de/s-anzeige/samsung-galaxy-tab-s7/3609458293-285-8415) | 250 € | 73614 Schorndorf | Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen) | Kleinanzeigen |
-
-## 🚲 Bikes (2)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2026-12-13 00:02 | [Garmin Rallye RS 210](https://www.kleinanzeigen.de/s-anzeige/garmin-rallye-rs-210/3596949232-230-7359) | 600 € | 86720 Nördlingen | Garmin Rally RS210 power-meter pedals | Kleinanzeigen |
-| 2026-11-15 08:28 | [Garmin Rally RS210 Powermeter Pedale](https://www.idealo.de/preisvergleich/OffersOfProduct/209644835_-rally-rs210-powermeter-pedale-garmin.html) | 684 € ▼ (was 689 €) |  | Garmin Rally RS210 – new price (idealo) | idealo |
 
 ## 🚗 Cars (16)
 
