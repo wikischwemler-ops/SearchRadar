@@ -2,22 +2,15 @@
 
 # SearchRadar – results
 
-Updated: 2027-01-01T16:44:45+00:00 (UTC) · 80 active listings
+Updated: 2027-01-01T22:47:44+00:00 (UTC) · 82 active listings
 
 
-## 💾 Electronics (4)
-
-| Found | Listing | Price | Details | Search | Portal |
-|---|---|---:|---|---|---|
-| 2027-01-01 16:40 | [Shokz OpenSwim Open Swim Pro Neu](https://www.kleinanzeigen.de/s-anzeige/shokz-openswim-open-swim-pro-neu/3612573065-172-372) | 125 € | 66424 Homburg | Shokz OpenSwim Pro – red/orange (used) | Kleinanzeigen |
-| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
-| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
-
-## 👕 Clothing (55)
+## 👕 Clothing (57)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
+| 2027-01-01 22:43 | [JACKE ADIDAS TERREX C MYSHELTER CB Funktionsjacke](https://www.kleinanzeigen.de/s-anzeige/jacke-adidas-terrex-c-myshelter-cb-funktionsjacke/3612984315-160-9081) | 80 € | 73457 Essingen | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2027-01-01 22:43 | [ADIDAS TERREX \| DSV Nationalteam \| PrimaLoft Thermoshorts \| NEU](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-dsv-nationalteam-primaloft-thermoshorts-neu/3612992750-160-8690) | 65 € | 89198 Westerstetten | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2027-01-01 16:40 | [Adidas TERREX Rain Jacket Regenjacke, Windbreaker Gr. S *NEU*](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-rain-jacket-regenjacke-windbreaker-gr-s-neu-/3612867970-160-4743) | 79 € | 34466 Wolfhagen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2027-01-01 00:29 | [Adidas Terrex Wander- & Trekkinghose, neu mit Etikett](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-wander-trekkinghose-neu-mit-etikett/3612374504-160-1582) | 50 € | 42117 Elberfeld-West | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-31 18:42 | [Skihose Adidas Terrex Skychaser GORE-TEX PRO Skitour - Größe S](https://www.kleinanzeigen.de/s-anzeige/skihose-adidas-terrex-skychaser-gore-tex-pro-skitour-groesse-s/3611997906-160-5538) | 95 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -66,10 +59,17 @@ Updated: 2027-01-01T16:44:45+00:00 (UTC) · 80 active listings
 | 2026-11-14 08:05 | [Adidas Terrex Spitzhacke S Herrenjacke S Übergangsjacke S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-spitzhacke-s-herrenjacke-s-uebergangsjacke-s/3559860513-160-702) | 25 € | 24143 Gaarden | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Outdoorjacke – Wasserdicht – Gr. S/M](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-wasserdicht-gr-s-m/3560022548-160-9333) | 25 € ▼ (was 40 €) | 70372 Bad Cannstatt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 5 older matches on the web overview._
+_… 7 older matches on the web overview._
+
+## 💾 Electronics (4)
+
+| Found | Listing | Price | Details | Search | Portal |
+|---|---|---:|---|---|---|
+| 2027-01-01 16:40 | [Shokz OpenSwim Open Swim Pro Neu](https://www.kleinanzeigen.de/s-anzeige/shokz-openswim-open-swim-pro-neu/3612573065-172-372) | 125 € | 66424 Homburg | Shokz OpenSwim Pro – red/orange (used) | Kleinanzeigen |
+| 2026-12-31 18:42 | [Samsung 970 Evo Plus 1TB NVMe M.2 SSD PCIe 3.0](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-nvme-m-2-ssd-pcie-3-0/3612277661-225-8453) | 110 € | 70771 Leinfelden-Echterdingen | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-27 14:31 | [Samsung 970 EVO Plus 1TB M.2 SSD](https://www.kleinanzeigen.de/s-anzeige/samsung-970-evo-plus-1tb-m-2-ssd/3608669972-225-8422) | 100 € | 71686 Remseck am Neckar | Samsung EVO M.2 NVMe SSD 1 TB (used) | Kleinanzeigen |
+| 2026-12-26 16:58 | [Shokz OpenSwim Pro](https://www.idealo.de/preisvergleich/OffersOfProduct/204400874_-openswim-pro-red-shokz.html) | 180 € |  | Shokz OpenSwim Pro Red – new price (idealo) | idealo |
 
 ## 🚲 Bikes (3)
 

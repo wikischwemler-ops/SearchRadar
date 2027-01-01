@@ -468,6 +468,10 @@
    "t": "2026-12-31T18:41:59+00:00",
    "m": false
   },
+  "bikes/Garmin Rally RS210 power-meter pedals|kleinanzeigen:3613124344": {
+   "t": "2027-01-01T22:43:13+00:00",
+   "m": false
+  },
   "bikes/Garmin Rally RS210 – new price (idealo)|idealo:209644835": {
    "t": "2026-11-15T08:28:16+00:00",
    "m": true
@@ -1912,6 +1916,14 @@
    "t": "2027-01-01T16:40:26+00:00",
    "m": true
   },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3612984315": {
+   "t": "2027-01-01T22:43:41+00:00",
+   "m": true
+  },
+  "clothing/Adidas Terrex – men, size S|kleinanzeigen:3612992750": {
+   "t": "2027-01-01T22:43:36+00:00",
+   "m": true
+  },
   "clothing/Salomon Outspeed Wool Hoodie – men, size S, black|kleinanzeigen:3563622177": {
    "t": "2026-12-11T14:59:50+00:00",
    "m": false
@@ -2275,6 +2287,10 @@
   "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3612277661": {
    "t": "2026-12-31T18:42:47+00:00",
    "m": true
+  },
+  "electronics/Samsung EVO M.2 NVMe SSD 1 TB (used)|kleinanzeigen:3613119115": {
+   "t": "2027-01-01T22:43:52+00:00",
+   "m": false
   },
   "electronics/Shokz OpenSwim Pro Red – new price (idealo)|idealo:204400731": {
    "t": "2026-12-26T16:58:36+00:00",
@@ -2716,6 +2732,26 @@
    "t": "2027-01-01T16:40:51+00:00",
    "m": false
   },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3612923927": {
+   "t": "2027-01-01T22:44:07+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3612946463": {
+   "t": "2027-01-01T22:44:07+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3612992332": {
+   "t": "2027-01-01T22:44:07+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3613016814": {
+   "t": "2027-01-01T22:44:07+00:00",
+   "m": false
+  },
+  "electronics/Shokz OpenSwim Pro – red/orange (used)|kleinanzeigen:3613018309": {
+   "t": "2027-01-01T22:44:07+00:00",
+   "m": false
+  },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:2914005555": {
    "t": "2026-12-08T04:23:10+00:00",
    "m": false
@@ -2974,6 +3010,10 @@
   },
   "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3611879293": {
    "t": "2026-12-31T10:48:27+00:00",
+   "m": false
+  },
+  "tablets/Tablet with HDMI out: Galaxy Tab S7/S8 or Xiaomi Pad 6 (50 km Plochingen)|kleinanzeigen:3613011816": {
+   "t": "2027-01-01T22:44:26+00:00",
    "m": false
   }
  },
