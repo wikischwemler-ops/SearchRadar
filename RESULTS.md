@@ -2,10 +2,10 @@
 
 # SearchRadar – results
 
-Updated: 2027-01-01T22:47:44+00:00 (UTC) · 82 active listings
+Updated: 2027-01-02T03:31:27+00:00 (UTC) · 80 active listings
 
 
-## 👕 Clothing (57)
+## 👕 Clothing (55)
 
 | Found | Listing | Price | Details | Search | Portal |
 |---|---|---:|---|---|---|
@@ -43,7 +43,6 @@ Updated: 2027-01-01T22:47:44+00:00 (UTC) · 82 active listings
 | 2026-12-06 21:51 | [Adidas Terrex Tech Flooce Kapuzenjacke Fleecejacke Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-tech-flooce-kapuzenjacke-fleecejacke-groesse-s/3592374313-160-8332) | 70 € | 87569 Mittelberg | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-06 13:25 | [Adidas Terrex Trekkinghose blau Gr. S neuwertig](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-trekkinghose-blau-gr-s-neuwertig/3591766815-160-17132) | 28 € ▼ (was 30 €) | 82041 Deisenhofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-05 17:11 | [Adidas Terrex MyShelter PrimeLoft Herbst/Winter Jacke weiß Gr. S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-myshelter-primeloft-herbst-winter-jacke-weiss-gr-s/3590825417-160-6817) | 75 € | 90489 Oststadt | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-12-02 08:58 | [adidas TERREX x and wander Fleece Pullover Jacke Blaugrau Gr. S L](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-x-and-wander-fleece-pullover-jacke-blaugrau-gr-s-l/3587550857-160-9508) | 35 € | 22549 Hamburg Lurup | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-02 08:58 | [Super warme Winterjacke Adidas terrex](https://www.kleinanzeigen.de/s-anzeige/super-warme-winterjacke-adidas-terrex/3587902629-160-4258) | 49 € | 04109 Leipzig, Zentrum | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-12-01 10:52 | [Adidas TERREX TECHROCK PRIMALOFT JACKET M 48](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-techrock-primaloft-jacket-m-48/3587352062-160-7257) | 55 € ▼ (was 69 €) | 86825 Bad Wörishofen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-29 17:47 | [DSV Adidas Terrex GER Winterhose](https://www.kleinanzeigen.de/s-anzeige/dsv-adidas-terrex-ger-winterhose/3585950518-160-1428) | 150 € | 58540 Meinerzhagen | Adidas Terrex – men, size S | Kleinanzeigen |
@@ -57,10 +56,11 @@ Updated: 2027-01-01T22:47:44+00:00 (UTC) · 82 active listings
 | 2026-11-16 20:27 | [Daunenweste von Adidas Terrex](https://www.kleinanzeigen.de/s-anzeige/daunenweste-von-adidas-terrex/3573607892-160-5538) | 80 € | 87509 Immenstadt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 21:28 | [Adidas Terrex Fleecejacke mit Kapuze und Windstopper, grau Gr S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-fleecejacke-mit-kapuze-und-windstopper-grau-gr-s/3571639270-160-2091) | 35 € | 40219 Hafen | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Spitzhacke S Herrenjacke S Übergangsjacke S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-spitzhacke-s-herrenjacke-s-uebergangsjacke-s/3559860513-160-702) | 25 € | 24143 Gaarden | Adidas Terrex – men, size S | Kleinanzeigen |
-| 2026-11-14 08:05 | [Adidas Terrex Outdoorjacke – Wasserdicht – Gr. S/M](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-outdoorjacke-wasserdicht-gr-s-m/3560022548-160-9333) | 25 € ▼ (was 40 €) | 70372 Bad Cannstatt | Adidas Terrex – men, size S | Kleinanzeigen |
 | 2026-11-14 08:05 | [Adidas Terrex Funktionsjacke Herren Gr.S Neu Original](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-funktionsjacke-herren-gr-s-neu-original/3562186735-160-247) | 110 € | 17491 Greifswald | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Hybrid Jacke schwarz](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-hybrid-jacke-schwarz/3562456348-160-26771) | 90 € | 13088 Stadtrandsiedlung Malchow | Adidas Terrex – men, size S | Kleinanzeigen |
+| 2026-11-14 08:05 | [Adidas Terrex Pullover Hoodie Sweatshirt Größe S](https://www.kleinanzeigen.de/s-anzeige/adidas-terrex-pullover-hoodie-sweatshirt-groesse-s/3565175136-160-6070) | 15 € | 85614 Kirchseeon | Adidas Terrex – men, size S | Kleinanzeigen |
 
-_… 7 older matches on the web overview._
+_… 5 older matches on the web overview._
 
 ## 💾 Electronics (4)
 
